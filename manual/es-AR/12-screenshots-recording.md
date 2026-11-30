@@ -20,7 +20,7 @@ Cuando marcás una zona, Omasnap guarda la captura, la copia al portapapeles y m
 
 El editor de anotaciones puede dibujar flechas, líneas, formas, resaltados, marcadores numerados, texto y tachados seguros; recortar o quitar una parte de la imagen; reconocer su texto con OCR; y ponerle un fondo. En el editor, apretá `Enter` para copiar y guardar el PNG terminado, `Ctrl + C` para copiarlo sin guardarlo o `Ctrl + S` para guardarlo sin copiarlo.
 
-Las capturas guardadas van a `~/Pictures/Screenshots` por defecto, con un nombre como `screenshot-2026-08-13_14-22-05-firefox.png`. Configurá `OMASNAP_SCREENSHOT_DIR` para usar otra carpeta — mirá [las preguntas frecuentes](46-faq.md) para saber dónde poner las variables de entorno de la sesión. Omasnap crea la carpeta cuando guarda la primera captura. Poné `[output] autosave = false` en `~/.config/omasnap/omasnap.conf` para desactivar el guardado automático; en ese caso las capturas solo se copian y se muestran en una vista previa durante 10 segundos, que podés dejar en pantalla con su botón de fijar o con `Ctrl + P`.
+Las capturas guardadas van a `~/Pictures/Screenshots` por defecto, con un nombre como `screenshot-2026-08-13_14-22-05-firefox.png`. Configurá `OMASNAP_SCREENSHOT_DIR` para usar otra carpeta — mirá [las preguntas frecuentes](46-faq.md) para saber dónde poner las variables de entorno de la sesión. Omasnap crea la carpeta cuando guarda la primera captura. Poné `[output] autosave = false` en `~/.config/omasnap/omasnap.conf` para desactivar el guardado automático; en ese caso las capturas solo se copian y se muestran en una vista previa durante 7 segundos, que podés dejar en pantalla con su botón de fijar o con `Ctrl + P`.
 
 Desde la terminal, `omarchy screenshot` abre la misma capa, y podés elegir el modo con el que arranca: `omarchy capture screenshot region`, `windows`, `fullscreen` o `scroll`. Un segundo argumento, `copy` o `save`, manda la captura directo a ese destino. Para editarla antes, usá `omarchy screenshot --editor=overlay` para un editor a pantalla completa o `omarchy screenshot --editor=window` para una ventana aparte.
 
@@ -43,11 +43,11 @@ Estos atajos existen solo mientras Omasnap está abierto, así que no pueden cho
 
 `Alt + Print Screen` abre _Acciones > Capturar > Grabar pantalla_, que te pregunta qué querés en la pista de audio: sin audio, audio del escritorio, escritorio más micrófono, o escritorio más micrófono más webcam. Esta última aparece solo si de verdad tenés una cámara conectada. Elegí una y el selector de grabación de Omarchy te deja marcar una zona o hacer clic en una ventana o un monitor.
 
-La grabación usa gpu-screen-recorder, que codifica en la GPU a 60fps y, si no le queda otra, pasa a la CPU. El resultado es un MP4 en `~/Videos`, con un nombre como `screenrecording-2026-08-13_14-22-05.mp4`. Configurá `OMARCHY_SCREENRECORD_DIR` para cambiarlo — pero ojo: a diferencia de la carpeta de capturas, esta tiene que existir de antes, o la grabación no arranca.
+La grabación usa gpu-screen-recorder, que codifica en la GPU a 60fps y, si no le queda otra, pasa a la CPU; en las GPU que no soporta, como las de Apple Silicon, Omarchy graba con wf-recorder. El resultado es un MP4 en `~/Videos`, con un nombre como `screenrecording-2026-08-13_14-22-05.mp4`. Configurá `OMARCHY_SCREENRECORD_DIR` para cambiarlo — pero ojo: a diferencia de la carpeta de capturas, esta tiene que existir de antes, o la grabación no arranca.
 
 Mientras grabás, aparece un indicadorcito en la barra. Hacé clic ahí para detener. También podés detenerla con `Alt + Print Screen` otra vez, o con la opción _Detener grabación de pantalla_ en _Acciones > Capturar > Grabar pantalla_, que aparece solo mientras hay algo grabándose.
 
-Al detenerla, hace un poco de limpieza antes de darte el archivo: recorta el primer cuadro y, si hay audio, lo normaliza a -14 LUFS y silencia el chasquido de captura de PipeWire del principio. Después aparece una notificación con una miniatura de la grabación. Hacé clic para reproducir el archivo en mpv.
+Al detenerla, hace un poco de limpieza antes de darte el archivo: recorta el primer cuadro y, si hay audio, lo normaliza a -14 LUFS y silencia el chasquido de captura de PipeWire del principio. Después aparece una notificación con una miniatura de la grabación. Elegí _Abrir_ para reproducir el archivo en Omaview, o _Cortar_ para recortarlo en Omacut.
 
 ### La webcam superpuesta
 

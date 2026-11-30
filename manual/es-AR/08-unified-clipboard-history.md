@@ -18,7 +18,7 @@ Usá `Super + A` y después `Super + C` para copiar todo lo que haya en un campo
 
 ### Historial del portapapeles
 
-El historial del portapapeles viene con la shell de Omarchy y funciona tanto para texto como para imágenes. Lo abrís con `Super + Ctrl + V`, elegís la entrada con Enter y queda en el portapapeles, lista para pegar con `Super + V`.
+El historial del portapapeles viene con la shell de Omarchy y funciona tanto para texto como para imágenes. Lo abrís con `Super + Ctrl + V` y elegís la entrada con Enter, que la pega directo en la app donde estabas. Usá `Shift + Return` para solo copiarla al portapapeles, `Alt + Return` para abrirla, `Delete` para sacarla del historial y `Shift + Delete` para borrar todo el historial.
 
  ![clipboard-history](images/clipboard-history.webp)
 

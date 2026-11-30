@@ -6,9 +6,9 @@ También es la única parte del escritorio que está siempre en pantalla, así q
 
 ## Qué trae por defecto
 
-La barra tiene tres secciones. A la izquierda están el logo de Omarchy (que abre el menú) y los indicadores de espacios de trabajo. En el centro tenés los indicadores de estado, el reloj, Elsewhen (un reloj mundial), el clima y una insignia de actualización de Omarchy. A la derecha: la bandeja del sistema, la distribución de teclado (cuando hay más de una configurada), agentes, bluetooth, red, audio, pantalla y energía.
+La barra tiene tres secciones. A la izquierda están el logo de Omarchy (que abre el menú) y los indicadores de espacios de trabajo. En el centro tenés los indicadores de estado, el reloj, Elsewhen (un reloj mundial), el clima y una insignia de actualización de Omarchy. A la derecha: la bandeja del sistema, la distribución de teclado (cuando hay más de una distribución o método de entrada configurado), agentes, bluetooth, red, audio, pantalla y energía.
 
-Algunos aparecen solo cuando tienen algo para decir. La distribución de teclado aparece solo si configuraste más de una. La insignia de actualización aparece solo cuando hay una actualización de Omarchy esperando. Y el ícono de agentes aparece la primera vez que Omarchy encuentra uso de IA para programar en la máquina (mirá [IA](17-ai.md)).
+Algunos aparecen solo cuando tienen algo para decir. La distribución de teclado aparece solo si configuraste más de una distribución o método de entrada. La insignia de actualización aparece solo cuando hay una actualización de Omarchy esperando.
 
 ## A hacer clic
 
@@ -19,6 +19,7 @@ Casi todos los widgets hacen algo con el clic izquierdo, el derecho y el del med
 | Menú | Menú de Omarchy | Terminal nueva | — |
 | Espacios de trabajo | Mostrar ese espacio de trabajo en este monitor | — | Rueda: espacio siguiente/anterior |
 | Reloj | Calendario | Cambiar el formato de la etiqueta | Medio: elegir zona horaria |
+| Reloj mundial | Panel del reloj mundial | Actualizar | Medio: actualizar |
 | Clima | Pronóstico | Clima completo como notificación | Medio: actualizar |
 | Audio | Panel de audio | Silenciar | Medio: panel · rueda: volumen |
 | Micrófono | Silenciar el micrófono | — | Medio: panel de audio · rueda: volumen de entrada |
@@ -27,7 +28,7 @@ Casi todos los widgets hacen algo con el clic izquierdo, el derecho y el del med
 | Pantalla | Panel de pantalla | — | Rueda: brillo |
 | Energía | Panel de energía | Mostrar/ocultar el porcentaje de batería | — |
 | Multimedia | Reproducir/pausar | Portada del disco | Medio: siguiente · rueda: anterior/siguiente |
-| Agentes | Panel de agentes | Abrir tu agente | Medio: siguiente suscripción |
+| Agentes | Panel de agentes | Abrir tu agente | Medio: actualizar el uso |
 | Bandeja | Pasá el cursor para abrir el cajón | Derecho en la flechita para administrar | — |
 | Actualización de Omarchy | Ejecutar la actualización | — | — |
 
@@ -46,6 +47,7 @@ Al hacer clic en un ícono de la barra se abre un panel, que es una ventanita en
 | `Super + Ctrl + P` | Energía |
 | `Super + Ctrl + Alt + D` | Calendario |
 | `Super + Ctrl + Alt + E` | Reloj mundial |
+| `Super + Ctrl + X` | Agentes |
 | `Super + Ctrl + 1-9` | Abrir/cerrar el panel número n de la sección derecha |
 
 Los paneles no son solo para mirar. Ahí es donde hacés las cosas de verdad:
@@ -53,7 +55,7 @@ Los paneles no son solo para mirar. Ahí es donde hacés las cosas de verdad:
 - **Audio** tiene un deslizador de volumen general, un selector de dispositivo de salida y un mezclador por aplicación, así podés bajarle el volumen a esa pestaña del navegador sin tocar todo lo demás.
 - **Red** busca redes Wi-Fi, muestra la intensidad de la señal, se conecta y te deja elegir un proveedor de DNS.
 - **Bluetooth** lista tus dispositivos con conectar/desconectar y nivel de batería.
-- **Energía** muestra estadísticas de la batería, cambia de perfil de energía (recuerda una elección distinta para batería y para enchufado) y muestra algo de información del sistema.
+- **Energía** muestra estadísticas de la batería, grafica las últimas 24 horas de nivel de batería y tiempo enchufada (pasá el cursor por una hora para ver qué consumió) junto con el tiempo de pantalla prendida, limita la carga para cuidar la batería, cambia de perfil de energía (recuerda una elección distinta para batería y para enchufado) y muestra algo de información del sistema.
 - **Pantalla** trae un deslizador de brillo, tamaño de texto, escalas predefinidas para el monitor y — cuando tenés más de una pantalla — controles por monitor. Mirá [monitores](33-monitors.md) para la historia completa.
 - **Reloj** abre una grilla del mes con números de semana ISO y botones para cambiar de mes.
 - **Reloj mundial** tiene una fila por ciudad, con su clima y cómo le va yendo el día. La búsqueda encuentra pueblos y ciudades además de zonas horarias, así que Fort Lauderdale es Fort Lauderdale y no Nueva York. Si la línea de arriba nombra la ciudad equivocada, hacé clic y decí dónde estás; si elegís un lugar con otra zona horaria, el reloj del sistema también se mueve ahí, algo práctico cuando viajás. Pasá el mouse por una ciudad y hacé clic en el botón de persona para decir quién vive ahí: nombres comunes, o usuarios de GitHub con `@` para que aparezcan sus caras.
@@ -74,7 +76,7 @@ Si desinstalás cualquiera de los dos servicios, su widget desaparece de la barr
 
 ## Indicadores
 
-El grupito del centro es el widget de indicadores. Son glifos de estado para los modos que activaste: no molestar, luz nocturna, un [recordatorio](09-reminders.md) pendiente, una grabación de pantalla en curso, mantener activo y [dictado](11-text-extraction-dictation.md). Se prenden cuando el modo está activo y, si no, no molestan — pasá el cursor por cualquier parte de la barra para ver los que están apagados. Hacer clic en un indicador activa o desactiva ese modo. Hay uno más que solo muestra estado: una sesión remota se prende en rojo mientras alguien está conectado a esta máquina por gliff.
+El grupito del centro es el widget de indicadores. Son glifos de estado para los modos que activaste: no molestar, luz nocturna, un [recordatorio](09-reminders.md) pendiente, una grabación de pantalla en curso y mantener activo, más avisos mientras está activado sudo sin contraseña o hay alguien conectado a una sesión remota. Se prenden cuando el modo está activo y, si no, no molestan — pasá el cursor justo al lado, donde irían los apagados, para verlos. Hacer clic en un indicador activa o desactiva ese modo. Hay uno más que solo muestra estado: una sesión remota se prende en rojo mientras alguien está conectado a esta máquina por gliff.
 
 Si preferís que estén siempre visibles, poné `alwaysShow` en `true` en el widget. Y si solo te interesan algunos, listá los que querés en `items`: `["Dnd", "Reminder", "NightLight"]`. Podés tener más de un widget de indicadores, así cada sección muestra un grupo distinto.
 
@@ -121,7 +123,7 @@ Todo se guarda en `~/.config/omarchy/shell.json`, bajo la clave `bar`. Acá ten�
   "version": 1,
   "bar": {
     "position": "top",
-    "background": "opaque",
+    "background": "none",
     "layout": {
       "left": [{ "id": "omarchy.menu" }, { "id": "omarchy.workspaces" }],
       "centerBegin": [{ "id": "omarchy.indicators" }],

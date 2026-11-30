@@ -40,25 +40,28 @@ Si alguno de los predeterminados no te sirve (por ejemplo, si querés `Super + S
 | `Super + Ctrl + L` | Bloquear la computadora |
 | `Super + W` o `Super + Q` | Cerrar ventana             |
 | `Ctrl + Alt + Del` | Cerrar todas las ventanas |
+| `Super + K` | Mostrar todos los atajos |
+| `Super + Alt + K` | Mostrar los atajos de tmux |
+| `Super + Ctrl + K` | Mostrar los atajos de herdr |
+| `Super + M` | Minimizar la ventana al dock |
 | `Super + T`               | Pasar la ventana de mosaico a flotante y viceversa             |
 | `Super + J` | Cambiar la orientación de la ventana (horizontal/vertical) |
 | `Super + O`               | Despegar la ventana: flotante y fija en todos los espacios |
-| `Super + L`               | Alternar entre las distribuciones dwindle, desplazamiento y flotante |
+| `Super + L`               | Alternar entre las distribuciones dwindle, flotante y desplazamiento |
 | `Super + Alt + L`         | Alternar las distribuciones en sentido inverso |
-| `Super + P`               | Alternar el estilo pseudo de la ventana (tamaño natural vs. estirada) |
 | `Super + F`                 | Pantalla completa              |
 | `Super + Alt + F`                 | Todo el ancho              |
 | `Super + Ctrl + F`                 | Pantalla completa dentro de la ventana              |
-| `Super + 1/2/3/4`         | Ir a un espacio de trabajo del monitor con foco |
+| `Super + 1…9/0`         | Ir a un espacio de trabajo del monitor con foco (0 es el 10) |
 | `Super + Tab` | Ir al siguiente espacio de trabajo del monitor con foco |
 | `Super + Shift + Tab` | Ir al espacio de trabajo anterior del monitor con foco |
 | `Super + Ctrl + Tab` | Volver al último espacio de trabajo usado en el monitor con foco |
-| `Super + Shift + 1/2/3/4` | Mandar la ventana a un espacio de trabajo del monitor con foco |
-| `Super + Shift + Alt + 1/2/3/4` | Mandar la ventana a un espacio de trabajo del monitor con foco sin seguirla |
+| `Super + Shift + 1…9/0` | Mandar la ventana a un espacio de trabajo del monitor con foco |
+| `Super + Shift + Alt + 1…9/0` | Mandar la ventana a un espacio de trabajo del monitor con foco sin seguirla |
 | `Super + S` | Mostrar/ocultar el scratchpad completo |
 | `Super + Alt + S` | Mandar la ventana al scratchpad completo |
-| `Super + Grave` | Mostrar/ocultar la consola Quake |
-| `Super + Shift + Grave` | Mandar la ventana a la consola Quake |
+| `Super + la tecla de arriba de Tab` (acento grave en los teclados de EE. UU.) | Mostrar/ocultar la consola Quake |
+| `Super + Shift + la tecla de arriba de Tab` (acento grave en los teclados de EE. UU.) | Mandar la ventana a la consola Quake |
 | `Super + Shift + Ctrl + Arrows` | Mandar la ventana al monitor en esa dirección |
 | `Super + Shift + Alt + Arrows` | Mandar el espacio de trabajo al monitor en esa dirección |
 | `Super + Arrow`  | Pasar el foco a la ventana en la dirección de la flecha, cruzando al monitor de ese lado en el borde de la pantalla |
@@ -90,8 +93,12 @@ Si alguno de los predeterminados no te sirve (por ejemplo, si querés `Super + S
 | `Alt + Shift + Tab` | Recorrer hacia atrás las ventanas del espacio de trabajo activo |
 | `Ctrl + Alt + Tab`| Pasar el foco al siguiente monitor |
 | `Ctrl + Alt + Shift + Tab`| Pasar el foco al monitor anterior |
+| `Super + I` | Cambiar el idioma de entrada (con más de una distribución o método de entrada) |
+| `Super + Shift + I` | Volver al idioma de entrada anterior |
 
-Los atajos para cambiar el tamaño usan las teclas físicas `code:20` y `code:21` (XKB `<AE11>` y `<AE12>`), sin importar qué caracteres tengan impresos. En los teclados de EE. UU. esas teclas son `-` y `=`; en los japoneses (JIS), `-` y `^`; en los españoles, `'` y `¡`. En JIS, `Super + ^` es `Super + Equal`, mientras que `Super + Shift + -` (que escribe `=`) es `Super + Shift + Minus`.
+En un touchpad, deslizar con tres y cuatro dedos cambia de espacio de trabajo, mueve ventanas y abre el menú y la consola Quake; los gestos están en [teclado, mouse y trackpad](34-keyboard-mouse-trackpad.md).
+
+Para cambiar el tamaño se usan las dos teclas a la derecha del 0, tengan impreso lo que tengan: `-` y `=` en los teclados de EE. UU., `+` y `´` en los daneses y suecos, `+` y `\` en los noruegos, `ß` y `´` en los alemanes, `'` y `¡` en los españoles, y `-` y `^` en los japoneses (JIS). `Super + K` las muestra como las tiene impresas tu teclado. En JIS, `Super + ^` es `Super + Equal`, mientras que `Super + Shift + -` (que escribe `=`) es `Super + Shift + Minus`. La escala del monitor y el administrador de contraseñas usan `/`; en las distribuciones que escriben `/` solo con Shift, como casi todas las europeas, usan en cambio la tecla a la izquierda del Shift derecho (`-` en la danesa y la alemana).
 
 ## Controles del sistema
 
@@ -102,6 +109,7 @@ Los atajos para cambiar el tamaño usan las teclas físicas `code:20` y `code:21
 | `Super + Ctrl + N`           | Panel de Wi-Fi/red    |
 | `Super + Ctrl + D`           | Panel de pantalla    |
 | `Super + Ctrl + P`           | Panel de energía    |
+| `Super + Ctrl + X`           | Panel de agentes    |
 | `Super + Ctrl + Alt + D`           | Panel de calendario    |
 | `Super + Ctrl + Alt + E`           | Panel de reloj mundial    |
 | `Super + Ctrl + 1-9`           | Abrir/cerrar un panel de la barra según su posición    |
@@ -111,7 +119,9 @@ Los atajos para cambiar el tamaño usan las teclas físicas `code:20` y `code:21
 | `Super + Ctrl + H` | Menú de hardware |
 | `Super + Ctrl + E` | Selector de emojis |
 | `Super + Ctrl + .` | Convertir archivos multimedia |
-| `Super + Shift + Ctrl + A` | Elegir un agente de IA |
+| `Super + Shift + Ctrl + A` | Abrir tu agente predeterminado |
+| Tecla `Power` | Menú del sistema |
+| `Super + Shift +` tecla `Copilot` | Menú de Omarchy |
 
 ## Ajustes
 
@@ -123,6 +133,11 @@ Los atajos para cambiar el tamaño usan las teclas físicas `code:20` y `code:21
 | `Alt + Volume Up/Down` | Cambiar el volumen de a 1% |
 | `Keyboard Brightness Up/Down` | Subir/bajar la luz del teclado |
 | `Keyboard Backlight` | Recorrer los niveles de luz del teclado |
+| `Ctrl + Brightness Up/Down` | Subir/bajar la luz del teclado, en teclados sin teclas propias para eso |
+| `Mic Mute` | Silenciar el micrófono |
+| `Shift + Mute` | Cambiar la salida de audio |
+| `Touchpad Toggle` | Prender o apagar el touchpad |
+| Tecla `Display` | Cambiar la distribución del espacio de trabajo |
 | `Alt + Play` | Tema siguiente |
 | `Alt + Shift + Play` | Tema anterior |
 
@@ -133,16 +148,17 @@ Los atajos para cambiar el tamaño usan las teclas físicas `code:20` y `code:21
 | `Super + Return`           | Terminal    |
 | `Super + Alt + Return` | Terminal con Tmux |
 | `Super + Ctrl + Return` | Herdr (administrador de agentes) |
-| `Super + Shift + Return`           | Navegador    |
+| `Super + Shift + Return` o `Super + Shift + B`  | Navegador    |
 | `Super + Shift + Alt + B`           | Navegador (privado/incógnito)    |
 | `Super + Shift + F`           | Administrador de archivos    |
 | `Super + Shift + Alt + F`           | Administrador de archivos en la carpeta actual de la terminal    |
 | `Super + Shift + M`           | Música (Spotify)    |
 | `Super + Shift + Alt + M`           | Música (cliamp)    |
 | `Super + Shift + /`           | Administrador de contraseñas (1password)    |
-| `Super + Shift + Q`           | Calculadora (Omacalc)    |
+| `Super + Shift + Q` o tecla `Calculator`  | Calculadora (Omacalc)    |
+| `Super + Shift + D`           | Docker (lazydocker, si está instalado)    |
 | `Super + Shift + T`           | Actividad (btop)    |
-| `Super + Shift + N`           | Editor (Neovim)  |
+| `Super + Shift + N`           | Editor (Plain, o el que elegiste como predeterminado)  |
 | `Super + Shift + C`           | Calendario ([HEY](https://hey.com/))  |
 | `Super + Shift + E`           | Correo ([HEY](https://hey.com/))  |
 | `Super + Shift + Alt + E`           | Correo nuevo ([HEY](https://hey.com/))  |
@@ -156,7 +172,7 @@ Los atajos para cambiar el tamaño usan las teclas físicas `code:20` y `code:21
 | `Super + Shift + O`           | Obsidian  |
 | `Super + Shift + W`           | Escritura (Omawrite)  |
 | `Super + Shift + X`           | X |
-| `Super + Shift + Alt + X`           | X Compose |
+| `Super + Shift + Alt + X`           | X (publicación nueva) |
 | `Super + Shift + Y`           | YouTube |
 
 Cambiá o agregá atajos en `~/.config/hypr/bindings.lua`.
@@ -181,11 +197,12 @@ En Linux, normalmente necesitás `Ctrl + Shift + C/V` para copiar y pegar en la 
 | `Super + Ctrl + Alt + C`            | Captura de pantalla (la misma, para teclados sin tecla Print Screen) |
 | `Super + Ctrl + C` | Menú de captura |
 | `Alt + Print Screen`            | Grabación de pantalla                     |
+| `Super + Shift + Ctrl + Alt + C` | Grabar la pantalla sin audio, sin pasar por el menú (apretalo otra vez para detener) |
 | `Super + Print Screen` | Selector de color |
 | `Super + Ctrl + Print Screen` | Extraer texto al portapapeles |
 | `Super + Alt + [` | Achicar la webcam superpuesta mientras grabás |
 | `Super + Alt + ]` | Agrandar la webcam superpuesta mientras grabás |
-| `Alt + Shift + L` | Copiar la URL actual de una web app o de Chromium |
+| `Alt + Shift + L` | Copiar la URL actual de una web app o del navegador |
 | `Alt + Shift + D` | Descargar el video de la página actual a `~/Videos` |
 | `Alt + Space` | Empezar/terminar el dictado (requiere _Configurar > Predeterminados > Dictado_) |
 | `Right Alt` | Mantener apretado para dictar (requiere _Configurar > Predeterminados > Dictado_) |
@@ -216,7 +233,7 @@ Todas las opciones de captura también están en _Acciones > Capturar_ en el men
 
 Los fondos extra van en `~/.config/omarchy/backgrounds/<theme name>`. También podés agregarlos desde _Instalar > Estilo > Fondo_ en el menú de Omarchy.
 
-Todas las opciones de estilo también están en _Estilo_ en el menú de Omarchy (`Super + Space`).
+Todas las opciones de estilo también están en _Apariencia_ en el menú de Omarchy (`Super + Space`).
 
 ## Alternar
 
@@ -408,4 +425,4 @@ Podés usar `Super + Ctrl + E` para abrir un selector completo de emojis que dej
 | `Shift + CapsLock Space N` | Tu nombre (el que ingresaste en la configuración)  |
 | `Shift + CapsLock Space E` | Tu email (el que ingresaste en la configuración)  |
 
-Podés agregar los tuyos editando `~/.XCompose` y después ejecutando `omarchy-restart-xcompose` en la terminal para que se tomen los cambios.
+Podés agregar los tuyos editando `~/.XCompose` y después ejecutando `omarchy restart xcompose` en la terminal para que se tomen los cambios.

@@ -8,7 +8,7 @@ Las notificaciones de una misma app o sitio se apilan en un mazo, así un canal 
 
 Las tarjetas ofrecen lo que traen: _Copiar código_ para los códigos de verificación (que quedan fuera del [historial del portapapeles](08-unified-clipboard-history.md) y se borran al minuto), más los botones que agregue la app. Los links en el texto de una notificación se abren con un clic.
 
-Para usarlas sin el mouse, apretá `Super + Ctrl + ,`. Se selecciona la notificación más nueva y sus botones se numeran: apretá un número para usar uno, `Enter` para hacer clic en la notificación, `↑` y `↓` para moverte entre notificaciones, `Delete` para descartar una y `Esc` para devolver el teclado. También lo suelta sola después de unos segundos sin actividad.
+`Super + ,` descarta la notificación más nueva, o abre lo que señala cuando lo ofrece; `Super + Alt + ,` descarta solo la última, `Super + Shift + ,` las descarta todas y `Super + Shift + Alt + ,` abre el historial. Para usarlas sin el mouse, apretá `Super + Ctrl + ,`. Se selecciona la notificación más nueva y sus botones se numeran: apretá un número para usar uno, `Enter` para hacer clic en la notificación, `↑` y `↓` para moverte entre notificaciones, `Delete` para descartar una y `Esc` para devolver el teclado. También lo suelta sola después de unos segundos sin actividad.
 
 Silenciar las notificaciones las retiene, salvo las confirmaciones del propio Omarchy, las alertas de emergencia y los códigos de verificación, que pediste hace un momento. Volvé a mostrar las últimas, retenidas o no, con `Super + Shift + Alt + ,`. El historial se guarda por un día.
 

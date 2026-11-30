@@ -8,9 +8,9 @@ Toda la memoria muscular que armaste alrededor de Cmd o de la tecla Windows pasa
 
 Tu reflejo de Spotlight, Raycast o el menú Inicio se convierte en `Super + Space`. Eso abre el menú de Omarchy, que abre aplicaciones, cambia ajustes, instala software, captura la pantalla — prácticamente todo. Empezá a escribir para filtrar. `Super + Alt + Space` muestra todas las aplicaciones en una sola grilla, como Launchpad. Mirá [navegación](04-navigation.md).
 
-### No hay dock ni íconos en el escritorio
+### Sin íconos en el escritorio, y el dock no molesta
 
-No hay nada para hacer clic y abrir cosas, ni íconos para acomodar en el escritorio. Las aplicaciones se abren con un atajo (`Super + Return` para la terminal, `Super + Shift + Return` para el navegador y `Super + K` para ver la lista de todo lo que tiene atajo) o desde el menú. La única pieza fija de la interfaz es [la barra superior](05-the-top-bar.md), que cubre lo que antes te resolvían la barra de menús, la bandeja del sistema y el Centro de notificaciones — y casi todos sus widgets hacen algo con clic izquierdo, derecho y del medio.
+No hay íconos para acomodar en el escritorio, y el dock se esconde apenas un espacio de trabajo tiene una ventana, hasta que llevás el puntero a su borde de la pantalla, el de abajo salvo que lo muevas (mirá [navegación](04-navigation.md)). Las aplicaciones se abren con un atajo (`Super + Return` para la terminal, `Super + Shift + Return` para el navegador y `Super + K` para ver la lista de todo lo que tiene atajo) o desde el menú. La única pieza fija de la interfaz es [la barra superior](05-the-top-bar.md), que cubre lo que antes te resolvían la barra de menús, la bandeja del sistema y el Centro de notificaciones — y casi todos sus widgets hacen algo con clic izquierdo, derecho y del medio.
 
 ### Las ventanas se acomodan solas
 
@@ -37,6 +37,10 @@ Gente de Windows: el historial del portapapeles de Win + V está en `Super + Ctr
 | Time Machine (para el sistema) | [Instantáneas del sistema](47-system-snapshots.md) automáticas en cada actualización |
 | App Store / descargar un instalador | _Instalar_ en el menú, o `omarchy pkg add` — mirá [otros paquetes](29-other-packages.md) |
 | Configuración del sistema / Panel de control | _Configurar_ en el menú, que edita archivos de configuración de texto plano — mirá [dotfiles](31-dotfiles.md) |
+| Finder / Explorador de archivos | Archivos, con `Super + Shift + F` — mirá [GUIs](22-guis.md) |
+| Safari / Edge | Google Chrome con `Super + Shift + Return`; elegí otro en _Configurar > Predeterminados > Navegador_ — mirá [navegadores](23-browsers.md) |
+| Vista Previa / Fotos | Omaview para imágenes, video y música, y Visor de documentos para los PDF — mirá [GUIs](22-guis.md) |
+| TextEdit / Bloc de notas | Plain, con `Super + Shift + N`; elegí otro en _Configurar > Predeterminados > Editor_ |
 
 ### Algunas cosas sí son distintas
 
@@ -50,7 +54,7 @@ Y cuando cerrás una ventana, la aplicación se cierra de verdad. No existe ese 
 
 ### En hardware Mac
 
-Omarchy anda bien en Macs con Intel — mirá [soporte para Mac](44-mac-support.md). Y el teclado te la hace fácil: Omarchy no reasigna nada, y Linux trata la tecla Command como Super, así que Super queda justo donde siempre estuvo Cmd. Tu pulgar ni se va a enterar.
+Omarchy anda bien en Macs con Intel, y en Macs con M1, M2 y M3 con Omarchy para Apple Silicon. Mirá [soporte para Mac](44-mac-support.md). Y el teclado te la hace fácil: Omarchy no reasigna nada, y Linux trata la tecla Command como Super, así que Super queda justo donde siempre estuvo Cmd. Tu pulgar ni se va a enterar.
 
 ### Dale dos semanas
 
