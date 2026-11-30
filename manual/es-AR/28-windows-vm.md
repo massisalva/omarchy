@@ -1,6 +1,6 @@
 # Máquina virtual de Windows
 
-Omarchy te da una forma fácil de correr Windows en una máquina virtual con Docker. La instalás con _Instalar > Windows_ desde el menú de Omarchy (`Super + Space`).
+Omarchy te da una forma fácil de correr Windows en una máquina virtual con Docker en máquinas x86_64. La instalás con _Instalar > Windows_ desde el menú de Omarchy (`Super + Space`).
 
 Tu computadora necesita virtualización KVM para esto, que la mayoría tiene, aunque a veces está desactivada en el BIOS; si es tu caso, el instalador te avisa. También vas a necesitar espacio en disco: lo que le des a Windows, más unos 10GB para la imagen en sí.
 
@@ -44,6 +44,6 @@ La versión instalada es Windows 11 Pro, sin activar. Vas a necesitar tu propia 
 
 Si esta computadora vino con Windows, la clave OEM sigue en el firmware aunque hayas instalado Omarchy. Mostrala con `omarchy windows key`. Esa clave está atada a esta computadora: activa un Windows reinstalado en este hardware, pero en general no activa la máquina virtual.
 
-Podés cambiar los recursos asignados más adelante volviendo a ejecutar `omarchy-windows-vm install`, que reescribe la configuración de la máquina virtual según tus respuestas. El archivo compose ahora vive en `/var/lib/omarchy/windows/docker-compose.yml` y es de root: es a propósito, para que un proceso que corra con tu usuario no pueda reescribirlo y hacer que el arranque privilegiado monte todo tu disco en el contenedor. Si necesitás editarlo a mano (por ejemplo, para montar un dispositivo USB), editalo con `sudo` y mirá todas las opciones en [el proyecto Dockur Windows](https://github.com/dockur/windows).
+Podés cambiar los recursos asignados más adelante ejecutando `omarchy windows vm install` en una terminal, que reescribe la configuración de la máquina virtual según tus respuestas. El archivo compose ahora vive en `/var/lib/omarchy/windows/docker-compose.yml` y es de root: es a propósito, para que un proceso que corra con tu usuario no pueda reescribirlo y hacer que el arranque privilegiado monte todo tu disco en el contenedor. Si necesitás editarlo a mano (por ejemplo, para montar un dispositivo USB), editalo con `sudo` y mirá todas las opciones en [el proyecto Dockur Windows](https://github.com/dockur/windows).
 
-Para borrar todo, usá _Eliminar > Windows_ desde el menú de Omarchy. Eso borra el disco de la máquina virtual y todos sus datos, así que asegurate antes de haber sacado de `~/Windows` todo lo que te importe.
+Para borrar todo, usá _Eliminar > Windows_ desde el menú de Omarchy. Eso borra el disco de la máquina virtual en `~/.windows` y todo lo instalado dentro de Windows, así que antes copiá fuera de la máquina virtual lo que necesites. Tu carpeta compartida `~/Windows` no se toca.

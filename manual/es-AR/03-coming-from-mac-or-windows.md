@@ -39,7 +39,7 @@ Gente de Windows: el historial del portapapeles de Win + V está en `Super + Ctr
 | Configuración del sistema / Panel de control | _Configurar_ en el menú, que edita archivos de configuración de texto plano — mirá [dotfiles](31-dotfiles.md) |
 | Finder / Explorador de archivos | Archivos, con `Super + Shift + F` — mirá [GUIs](22-guis.md) |
 | Safari / Edge | Google Chrome con `Super + Shift + Return`; elegí otro en _Configurar > Predeterminados > Navegador_ — mirá [navegadores](23-browsers.md) |
-| Vista Previa / Fotos | Omaview para imágenes, video y música, y Visor de documentos para los PDF — mirá [GUIs](22-guis.md) |
+| Vista Previa / Fotos | Omaview para imágenes, video y música, y Document Viewer para los PDF — mirá [GUIs](22-guis.md) |
 | TextEdit / Bloc de notas | Plain, con `Super + Shift + N`; elegí otro en _Configurar > Predeterminados > Editor_ |
 
 ### Algunas cosas sí son distintas

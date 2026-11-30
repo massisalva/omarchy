@@ -12,19 +12,19 @@ Saltás entre los distintos paneles con `Tab`. En el panel Files, elegís los ar
 
 [Btop](https://github.com/aristocratos/btop) es un monitor de recursos hermoso que muestra el uso de memoria, CPU, disco y red. También lista todos los procesos activos y te deja administrarlos.
 
-Omarchy lo llama Activity, y lo abrís con `Super + Shift + T`. Se abre como ventana flotante, que podés meter en el mosaico con `Super + T`.
+Omarchy lo llama Activity Monitor, y lo abrís desde el lanzador de apps o con `Super + Shift + T`. Se abre como ventana flotante, que podés meter en el mosaico con `Super + T`.
 
 ## Herdr
 
-[Herdr](https://github.com/omacom-io/herdr) es un administrador de espacios de trabajo para la terminal que te da espacios de trabajo, pestañas y paneles, y los mantiene todos corriendo en una sesión persistente de la que podés desconectarte y a la que podés volver después.
+[Herdr](https://herdr.dev) es un administrador de espacios de trabajo para la terminal que te da espacios de trabajo, pestañas y paneles, y los mantiene todos corriendo en una sesión persistente de la que podés desconectarte y a la que podés volver después.
 
-Lo abrís (o te reconectás a tu sesión) con `Super + Ctrl + Return`. Omarchy trae una configuración de Herdr que copia la de Tmux, así que acá la tecla prefijo también es `Ctrl + Space`. Podés ver todos los atajos de teclado con `Super + Ctrl + K`.
+Lo abrís (o te reconectás a tu sesión) desde el lanzador de apps o con `Super + Ctrl + Return`. Omarchy trae una configuración de Herdr que copia la de Tmux, así que acá la tecla prefijo también es `Ctrl + Space`. Podés ver todos los atajos de teclado con `Super + Ctrl + K`.
 
 ## Fastfetch
 
 [Fastfetch](https://github.com/fastfetch-cli/fastfetch) muestra información del sistema, como la versión del kernel, el tiempo encendido, el tema, la CPU, la memoria y más. Es el sucesor de la popular herramienta neofetch.
 
-Omarchy lo empaquetó como _Acerca de_ en el menú de Omarchy (`Super + Space`).
+Omarchy lo empaquetó como _Sistema > Acerca de_ en el menú de Omarchy (`Super + Space`).
 
 ## Cliamp
 

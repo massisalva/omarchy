@@ -37,7 +37,7 @@
   "agents.readyForMore": "%1 está listo para seguir",
   "agents.readyForMoreBody": "Ahora los tokens salen de la cuenta de %1",
   "agents.readyToCode": "%1 está listo",
-  "agents.readyToCodeBody": "Hacé algo copado",
+  "agents.readyToCodeBody": "Creá algo genial",
   "agents.resumeDirMissing": "No se retomó el agente",
   "agents.resumeDirMissingBody": "La carpeta guardada no existe: %1",
   "agents.runningCaughtUp": "Las sesiones abiertas de %1 también se pasaron.",

@@ -4,7 +4,7 @@ Omarchy no es solo para la _pRoDUcTiViDaD_, también es para divertirse, ¿y qu�
 
 Gracias al trabajo increíble de Valve con [la capa de compatibilidad Proton](https://en.wikipedia.org/wiki/Proton_(software)), hoy hay decenas de miles de juegos modernos que se pueden jugar en Linux. Ah, ¿sabías que la [Steam Deck](https://store.steampowered.com/steamdeck/) en realidad corre Arch?
 
-Todos los instaladores de juegos están en _Instalar > Juegos_ en el menú de Omarchy (`Super + Space`). Si alguna vez querés deshacer alguno, usá _Eliminar > Juegos_.
+Todos los instaladores de juegos están en _Instalar > Juegos_ en el menú de Omarchy (`Super + Space`). Si alguna vez querés deshacer alguno, usá _Eliminar > Juegos_. Minecraft, NVIDIA GeForce NOW, Battle.net, Lutris y Heroic se ofrecen solo en máquinas x86.
 
 ## Steam
 
@@ -60,7 +60,7 @@ Instalá el soporte para joysticks Bluetooth de Xbox eligiendo _Instalar > Juego
 
 ## Moonlight (jugar por streaming desde una PC)
 
-El [cliente Moonlight](https://github.com/moonlight-stream/moonlight-qt) viene preinstalado en Omarchy, así que podés jugar por streaming desde una PC con Windows que tenga [Sunshine](https://app.lizardbyte.dev/Sunshine/) de una. Abrí Moonlight con `Super + Space`.
+Instalá el [cliente Moonlight](https://github.com/moonlight-stream/moonlight-qt) eligiendo _Instalar > Juegos > Moonlight_ en el menú de Omarchy (`Super + Space`), y vas a poder jugar por streaming desde una PC con Windows que tenga [Sunshine](https://app.lizardbyte.dev/Sunshine/).
 
 Si tanto tu máquina con Omarchy como la PC gamer remota están conectadas por cable, la experiencia es igual a jugar en local. Subí la resolución a la nativa, poné la frecuencia de actualización en 120Hz y la tasa de bits al máximo: es la mejor forma de jugar shooters competitivos como Fortnite en Linux.
 
