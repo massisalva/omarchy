@@ -107,11 +107,21 @@ print(f"{len(prune)} textos borrados; {len(pending)} pendientes")
 EOF
 ```
 
-Dos atajos para traducir a mano:
+Atajos para traducir a mano:
 
 - **es-MX ya está traducido** por el workflow de upstream (`default/i18n/es-MX/`, `manual/es-MX/`). Sirve de borrador: pasalo a voseo y al vocabulario de abajo.
 - **Muchos textos "nuevos" solo cambiaron de clave** (por ejemplo, cuando el menú Style pasó a Appearance). Si el inglés es idéntico al de una clave vieja de es-AR, reusá esa traducción; revisá igual el contexto, porque el mismo texto en inglés puede significar otra cosa (como "Windows": el sistema o las ventanas).
 - **Las opciones de a pares** (`...-on` / `...-off`) son acciones: se muestra la que corresponde al estado actual y hace el cambio. Por ejemplo, "Con luz nocturna" aparece con la luz apagada y la prende.
+- **Capítulos del manual que cambiaron:** cada capítulo de `manual/es-AR/` tiene las mismas líneas que el inglés que traduce, así que no hace falta retraducirlo entero. `scripts/es-ar-manual-hunks.py` muestra solo los cambios del inglés junto a las líneas de es-AR que reemplazan, y aplica la traducción de cada cambio en su lugar. `BASE` es el punto en común del fork y upstream antes del merge:
+
+  ```bash
+  BASE=$(git merge-base HEAD^1 HEAD^2)   # con el merge ya commiteado en HEAD
+  python3 scripts/es-ar-manual-hunks.py show --base "$BASE" 17-ai.md
+  # escribir /tmp/17-ai.json: {"0": ["línea traducida", ...], "1": [...]}
+  python3 scripts/es-ar-manual-hunks.py apply --base "$BASE" 17-ai.md /tmp/17-ai.json
+  ```
+
+  Si ya hiciste commits de traducción encima del merge, usá el hash del merge en lugar de `HEAD` (`git merge-base <merge>^1 <merge>^2`). Un capítulo nuevo, o uno que perdió la correspondencia de líneas, se traduce entero a mano; el script lo avisa.
 
 Al traducir, respetá las convenciones de es-AR:
 
