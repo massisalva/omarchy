@@ -1,12 +1,12 @@
 # Omarchy en...
 
-### Chips Apple M1/M2
+### Mac con Apple Silicon
 
-[Asahi Alarm](https://asahi-alarm.org/) es una versión de Arch para computadoras Apple M1/M2 armada sobre [Asahi Linux](https://asahilinux.org/). Con algo de esfuerzo, podés hacer andar Omarchy encima. Mirá [la guía hecha por la comunidad](https://github.com/omarchy-mac/omarchy-mac).
+Omarchy para Apple Silicon funciona en Mac con M1, M2 y M3 y se instala al lado de macOS. Mirá [Omarchy para Apple Silicon](44-mac-support.md#omarchy-for-apple-silicon) en el capítulo de soporte para Mac.
 
-### Máquina virtual en Apple
+### Probar Omarchy en una Mac
 
-También podés instalar Omarchy dentro de una máquina virtual de Parallels. Es un proceso bastante engorroso, pero también hay [una guía hecha por la comunidad](https://github.com/omacom/omarchy/discussions/452) para eso.
+[Try Omarchy](https://github.com/omacom/try-omarchy) corre Omarchy en una máquina virtual en cualquier Mac con Apple Silicon y macOS 15 o más nuevo, sin particionar ni instalar nada al lado de macOS.
 
 ### VirtualBox
 

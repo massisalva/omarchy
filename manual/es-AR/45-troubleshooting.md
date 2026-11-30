@@ -30,7 +30,7 @@ En algunas notebooks, Omarchy aplica solo un ajuste que corrige la respuesta en 
 
 ### ¿Por qué no puedo iniciar sesión ni usar sudo con mi contraseña?
 
-Seguramente la escribiste mal demasiadas veces y te bloquearon. Si te pasa en la pantalla de bloqueo, podés apretar `CTRL + ALT + F2` para abrir otra TTY, iniciar sesión como root y ejecutar `faillock --reset --user [your-username]`. Eso saca el bloqueo y listo.
+Seguramente la escribiste mal diez veces y te bloquearon. El bloqueo se va solo a los dos minutos. Si no podés esperar, y te pasa en la pantalla de bloqueo, podés apretar `CTRL + ALT + F2` para abrir otra TTY, iniciar sesión como root y ejecutar `faillock --reset --user [your-username]`. Eso saca el bloqueo y listo.
 
 ### Acepta mi contraseña, pero vuelvo a la pantalla de inicio de sesión
 

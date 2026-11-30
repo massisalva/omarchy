@@ -1,8 +1,68 @@
 # Soporte para Mac
 
-Omarchy trae soporte integrado para **Macs con Intel**. Por ahora hay un par de limitaciones conocidas, pero si las tenés claras y no te molestan, vas a poder darles una segunda vida a tus Macs viejas instalándoles Omarchy.
+## Omarchy para Apple Silicon
 
-Tené en cuenta que, por ahora, no hay soporte directo para instalar en una Mac de la serie M. Podés enterarte cómo viene eso en #omarchy-on-other en nuestro [Discord](https://discord.gg/tXFUdasqhY).
+Omarchy para Apple Silicon es una solución oficial de Omacom, que salió por primera vez con Omarchy 4.5. Se instala al lado de macOS, y elegís entre los dos cuando arranca tu Mac.
+
+¿Te llegó un aviso sobre Omarchy Mac? Andá a [Si venís de Omarchy Mac](#coming-from-omarchy-mac).
+
+Funciona en estas Mac:
+
+| Mac | Chips |
+| --- | --- |
+| MacBook Air | M1, M2, M3 |
+| MacBook Pro | M1, M1 Pro, M1 Max, M2, M2 Pro, M2 Max, M3, M3 Pro, M3 Max |
+| MacBook Neo | A18 Pro |
+| Mac mini | M1, M2, M2 Pro |
+| Mac Studio | M1 Max, M1 Ultra, M2 Max, M2 Ultra |
+| iMac | M1, M3 |
+| Mac Pro | M2 Ultra |
+
+Las Mac con M4 o más nuevas todavía no están soportadas. El soporte para M4 se está probando en el canal edge y es lo que viene. El instalador revisa tu Mac antes de cambiar nada.
+
+En cualquier Mac con Apple Silicon, M4 y más nuevas incluidas, podés correr Omarchy en una máquina virtual con [Try Omarchy](https://github.com/omacom/try-omarchy).
+
+### Qué necesitás
+
+- macOS 15 Sequoia o posterior, y una cuenta de administrador
+- Espacio libre en el disco para Omarchy. El instalador sugiere un tamaño y te deja cambiarlo.
+- Una copia de seguridad de tu Mac, corriente y conexión a internet. La instalación descarga varios gigas.
+
+### Instalación
+
+Se instala desde macOS. Instalá el Omarchy Installer con [Homebrew](https://brew.sh):
+
+```sh
+brew install omacom/mac/omarchy
+```
+
+O bajá el Omarchy Installer más nuevo desde su [página de versiones](https://github.com/omacom/omarchy-mac-installer/releases) y abrilo.
+
+El instalador revisa tu Mac, te muestra el plan y le hace lugar a Omarchy achicando la partición de macOS. macOS queda en el disco y no hace falta ningún pendrive. Cuando termina la primera etapa, te guía para terminar la configuración en la Recuperación de macOS: apagá la Mac, mantené apretado el botón de encendido hasta que aparezca "Cargando opciones de arranque", elegí Omarchy y seguí los pasos.
+
+En el primer arranque, Omarchy te pide una contraseña que cifra su disco. No hay clave de recuperación: si te olvidás la contraseña, tus archivos de Omarchy no se pueden recuperar.
+
+Para pasar después de Omarchy a macOS o al revés, apagá la Mac, mantené apretado el botón de encendido hasta que aparezcan las opciones de arranque y elegí uno.
+
+### Si venís de Omarchy Mac
+
+Omarchy Mac ahora es parte de Omarchy para Apple Silicon, y todas las Mac que lo corrían están soportadas. Tu instalación actual sigue andando, y sus paquetes del sistema se siguen actualizando, pero ya no recibe actualizaciones de Omarchy. No hay fecha límite ni actualización en el lugar: hacés una copia de seguridad, sacás la instalación vieja, instalás de cero y restaurás. Los pasos 2 a 5 pasan en macOS, así que abrí esta página en el celular antes de reiniciar.
+
+1. **Hacé la copia desde Omarchy, fuera de la Mac.** Sacar la instalación vieja la borra, y macOS no puede leer el disco de Omarchy. Copiá tu carpeta personal a un disco externo o a otra computadora, incluidas las claves SSH y GPG, los perfiles del navegador y el trabajo que no subiste. Guardá tu lista de paquetes con `pacman -Qqe > ~/packages.txt`. Hacé una copia de macOS también, porque sacar e instalar le cambian el tamaño al disco.
+2. **Arrancá tu Mac en macOS.** Apagala, mantené apretado el botón de encendido hasta que aparezcan las opciones de arranque y elegí macOS.
+3. **Instalá el Omarchy Installer** como se explica en [Instalación](#installing).
+4. **Sacá la instalación vieja.** Abrí el Omarchy Installer y elegí Installation > Remove Omarchy. Te muestra lo que va a borrar y le devuelve el espacio a macOS. Si no reconoce tu instalación, se detiene sin tocar el disco. Pedí ayuda en [Discord](https://discord.gg/tXFUdasqhY) en vez de borrar particiones a mano, que puede borrar macOS.
+5. **Instalá Omarchy para Apple Silicon** con el instalador.
+6. **Restaurá tus archivos.** Traé tu configuración de a partes en vez de copiar todo `~/.config` encima de los valores nuevos, porque la configuración vieja los puede pisar.
+
+### Para tener en cuenta
+
+- En las MacBook con M1 y M2, se despiertan de la suspensión abriendo la tapa o apretando el botón de encendido.
+- Preguntas o problemas: consultá en nuestro [Discord](https://discord.gg/tXFUdasqhY).
+
+El [README del instalador](https://github.com/omacom/omarchy-mac-installer#readme) explica los canales de versiones, cómo actualizar el instalador y cómo sacar Omarchy.
+
+## Macs con Intel
 
 En una prueba simple, logramos un 36 % más de rendimiento en una MacBook Pro de 2019 solo por instalar Omarchy.
 
@@ -35,11 +95,17 @@ Hay que desactivar el Arranque seguro de Apple para poder arrancar desde el pend
 3. Elegí el dispositivo naranja EFI Boot
 4. Seguí con la [instalación como siempre](02-getting-started.md)
 
-El instalador detecta el hardware Mac y aplica solo las correcciones que hacen falta: los drivers y el firmware del Wi-Fi Broadcom, el driver de teclado SPI en los modelos de MacBook que lo necesitan y un arreglo de suspensión del NVMe para esos mismos modelos.
+El instalador detecta el hardware Mac y aplica solo las correcciones que hacen falta: los drivers y el firmware del Wi-Fi Broadcom, el driver de la cámara FaceTime HD en las máquinas con una Broadcom 1570 (su firmware se baja de Apple cuando la Mac está conectada, porque el instalador funciona sin conexión), el driver de teclado SPI en los modelos de MacBook que lo necesitan y un arreglo de suspensión del NVMe para esos mismos modelos.
 
 ### Limitaciones conocidas
 
 La gente de la comunidad trabaja todo el tiempo en soluciones para estas cosas, así que si alguna te complica, sumate a #omarchy-on-other en nuestro [Discord](https://discord.gg/tXFUdasqhY) y fijate si hay formas nuevas de resolverlo.
+
+#### Cámara FaceTime HD
+
+El driver de la cámara cuelga la máquina si está cargado cuando la Mac hiberna, así que primero se descarga. No se puede descargar mientras una app tiene la cámara abierta, así que la hibernación se cancela con una notificación que nombra la app: cerrala y volvé a hibernar. Eso incluye la hibernación automática con la batería en nivel crítico, y la suspensión seguida de hibernación, que se rechaza antes de suspender. La suspensión común la rechaza el propio driver mientras la cámara está abierta, sin notificación.
+
+El firmware de la cámara se baja de Apple, así que la cámara funciona recién cuando la Mac estuvo conectada. La descarga arranca al iniciar y se reintenta cada 15 minutos mientras el problema sea la red; si el archivo de Apple cambió, se detiene y espera una actualización de Omarchy. Si la cámara no aparece, `journalctl -u facetimehd-firmware-fetcher` dice por qué, `sudo systemctl restart facetimehd-firmware-fetcher` lo vuelve a intentar, y un reinicio carga el driver si la descarga terminó pero la cámara sigue sin aparecer.
 
 #### Equipos con chip T1
 

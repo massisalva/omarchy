@@ -28,17 +28,21 @@ La instalación de Omarchy es prácticamente igual a la normal. Después de eleg
 
  ![dual-boot-5](images/dual-boot-5.webp)
 
-Confirmá que todo esté bien y esperá a que termine la instalación como siempre. Acá también podrías elegir instalar sin cifrado (no recomendado), igual que en una instalación de disco completo.
+Confirmá que todo esté bien y esperá a que termine la instalación como siempre.
  ![dual-boot-6](images/dual-boot-6.webp)
 
 ## Agregar otras instalaciones al gestor de arranque
 
 Al terminar la instalación de Omarchy, vas a ver que ahora el gestor de arranque predeterminado es Limine. Así que también podés agregarle a Limine opciones para tus otras instalaciones, como Windows.
 
-Para agregar otros sistemas operativos, ejecutá `limine-scan` y seguí las instrucciones para agregar las entradas que quieras a tu configuración de Limine. El menú de arranque queda oculto por defecto y arranca Omarchy después de un segundo. Para elegir Windows u otra entrada, apretá cualquier tecla apenas arranca Limine; cuando aparezca el menú, elegí una entrada con las flechas y apretá Enter. Si Omarchy arranca antes de que aprietes una tecla, reiniciá y probá de nuevo. Si activaste _Configurar > Arranque directo_, el firmware se saltea Limine por completo, así que elegí Limine desde el menú de arranque de tu BIOS o volvé a usar _Configurar > Arranque directo_ para sacar la entrada.
+Para agregar otros sistemas operativos, ejecutá `limine-scan` y seguí las instrucciones para agregar las entradas que quieras a tu configuración de Limine. El menú de arranque queda oculto por defecto y arranca Omarchy después de un segundo. Para elegir Windows u otra entrada, apretá cualquier tecla apenas arranca Limine; cuando aparezca el menú, elegí una entrada con las flechas y apretá Enter. Si Omarchy arranca antes de que aprietes una tecla, reiniciá y probá de nuevo.
 
 ## Bitlocker
 
 Ojo: este método de instalación no es compatible con Bitlocker, porque Bitlocker cifra todo el disco, no solo la partición. Si te aparece un error que dice que Bitlocker está activado, arrancá Windows, entrá a **Settings -> Privacy & Security -> Device encryption** y desactivá Bitlocker. Descifrar el disco puede tardar un rato.
 
  ![dual-boot-7](images/dual-boot-7.webp)
+
+## Reinstalar Windows
+
+Si esta computadora vino con Windows, su clave de producto está guardada en el firmware. Ejecutá `omarchy windows key` para verla, así podés volver a activar Windows si alguna vez lo reinstalás en esta máquina.

@@ -28,7 +28,7 @@ Eso muestra Domingo 10:55 AM.
 
 ### ¿Cómo cambio mi zona horaria?
 
-Abrí _Actualizar > Zona horaria_ en el menú de Omarchy y elegila de la lista. Si la zona horaria está bien pero el reloj se atrasó o se adelantó, _Actualizar > Hora_ reinicia la sincronización de la hora por vos.
+Abrí _Configurar > Región > Zona horaria_ en el menú de Omarchy y elegila de la lista. Si la zona horaria está bien pero el reloj se atrasó o se adelantó, _Actualizar > Hora_ reinicia la sincronización de la hora por vos.
 
 ### ¿Cómo cambio el DNS, comparto el Wi-Fi o mido la velocidad de la conexión?
 
@@ -38,13 +38,9 @@ Todo eso está en [redes](35-networking.md).
 
 _Acciones > Medir velocidad > Velocidad de disco_ mide en vivo la velocidad de lectura y escritura de tu disco, o usá `omarchy disk speedtest` desde la terminal.
 
-### ¿Por qué no puedo iniciar sesión con mi cuenta de Google en Chromium?
-
-La versión de código abierto de Chromium no trae las credenciales OAuth que Google pide para iniciar sesión con una cuenta. Abrí _Instalar > Servicio > Cuenta de Chromium_ en el menú de Omarchy para agregarlas, reiniciá el navegador y el inicio de sesión va a funcionar.
-
 ### ¿Cómo agrego una impresora?
 
-La impresión ya viene configurada y andando, y cada impresora la agregás vos desde _Print Settings_ en el lanzador de aplicaciones (`Super + Space`).
+La impresión ya viene configurada y andando, y cada impresora la agregás vos desde _Print Settings_ en el lanzador de aplicaciones (`Super + Alt + Space`).
 
 Elegí _Add_ y dale un momento para buscar: una impresora conectada por USB, y la mayoría de las impresoras de red, aparecen solas. Si la tuya no está en la lista, elegí _Network Printer > Internet Printing Protocol (ipp)_ y escribí su dirección: te la dice la pantallita de la impresora o su página web, y suele ser algo como `192.168.1.50` con la cola `ipp/print`. Después _Forward_ te ofrece un driver: una impresora moderna anda mejor con el perfil sin driver _IPP Everywhere_, y una más viejita necesita el driver propio del modelo.
 

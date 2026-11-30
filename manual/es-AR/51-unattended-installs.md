@@ -11,7 +11,7 @@ Los archivos son exactamente los que escribe el propio asistente del instalador,
 | Archivo | Requerido | Propósito |
 |------|----------|---------|
 | `user_configuration.json` | Sí | Disco, nombre del equipo, zona horaria, teclado |
-| `user_credentials.json` | Sí | Nombre de usuario y hash de la contraseña |
+| `user_credentials.json` | Sí | Nombre de usuario y hash de la contraseña, y la frase de contraseña de LUKS para una instalación cifrada |
 | `user_encrypt_installation.txt` | No | `true` cuando la configuración tiene un bloque `disk_encryption` |
 | `authorized_keys` | No | Claves públicas SSH, una por línea |
 | `tailscale_authkey` | No | Clave de autenticación de Tailscale para sumarse a tu tailnet en el primer arranque |
@@ -58,4 +58,4 @@ El orden de arranque pone el disco primero a propósito: en el primer arranque, 
 
 ## Dos advertencias
 
-Las instalaciones desatendidas cifradas no son del todo desatendidas: alguien igual tiene que escribir la frase de contraseña de LUKS en el primer arranque. Y el bloque `disk_encryption` de `user_configuration.json` tiene esa frase en texto plano, así que tratá una unidad cidata hecha a partir de una instalación cifrada como el secreto que es.
+Las instalaciones desatendidas cifradas no son del todo desatendidas: alguien igual tiene que escribir la frase de contraseña de LUKS en el primer arranque. Y esa frase va en el nivel superior de `user_credentials.json` como `encryption_password` — archinstall la lee de ahí, no del bloque `disk_encryption` de `user_configuration.json` —, así que tratá una unidad cidata hecha a partir de una instalación cifrada como el secreto que es.

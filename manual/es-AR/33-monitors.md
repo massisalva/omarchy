@@ -31,9 +31,11 @@ Acepta un tamaño en píxeles entre 9 y 20, y cambia juntos la shell de Omarchy,
 
 ### Extender y duplicar la pantalla de la notebook
 
-Cuando conectás una pantalla externa a la notebook, el escritorio se extiende automáticamente. Pero podés pasar a duplicar la pantalla con _Acciones > Hardware_ en el menú de Omarchy o con `Super + Ctrl + Alt + Delete`. Viene especialmente bien si esa pantalla externa es un proyector y querés mostrar algo mientras trabajás.
+Cuando conectás una pantalla externa a la notebook, el escritorio se extiende automáticamente. Pero podés pasar a duplicar la pantalla con _Extender_ | _Duplicar_ en el panel de pantalla de la barra superior, con _Acciones > Hardware_ en el menú de Omarchy o con `Super + Ctrl + Alt + Delete`. Viene especialmente bien si esa pantalla externa es un proyector y querés mostrar algo mientras trabajás.
 
 Cuando estás extendiendo, al cerrar la tapa de la notebook se apaga sola la pantalla interna. Al abrir la tapa se vuelve a prender. También lo podés controlar a mano con _Acciones > Hardware_ en el menú de Omarchy o con `Super + Ctrl + Delete`.
+
+Mientras la notebook está enchufada, cerrar la tapa nunca la suspende, así que una notebook conectada a un dock sigue despierta aunque la pantalla externa se desconecte un momento. Sin pantalla externa, cerrar la tapa con el cargador puesto solo la bloquea. En batería, cerrar la tapa la suspende como siempre.
 
 ### Acomodar varias pantallas
 
