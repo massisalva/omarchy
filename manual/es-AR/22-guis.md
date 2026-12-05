@@ -30,6 +30,24 @@ Abrís Obsidian con `Super + Shift + O`. Para que siga el tema del sistema, ten�
 
 Abrís Omawrite con `Super + Shift + W`.
 
+## Plain
+
+[Plain](https://github.com/omacom/plain) es el editor de texto propio de Omarchy, simplísimo, para archivos de configuración, con las teclas de siempre, como `Ctrl + S`, `Ctrl + Z` y `Ctrl + F`. Es el editor predeterminado en las instalaciones nuevas, así que es el que abre los archivos de configuración y de texto, salvo que elijas otro en _Configurar > Predeterminados > Editor_.
+
+Abrís Plain con `Super + Shift + N`, o como _Text Editor_ desde el lanzador de aplicaciones (`Super + Space`).
+
+## Fantasi
+
+[Fantasi](https://github.com/omacom/fantasi) hace imágenes, clips de video y canciones en tu propia máquina con los [modelos locales](17-ai.md#local-models) de Omarchy. Describí una imagen y mirá cómo aparece; después cambiala diciendo qué tiene que cambiar.
+
+Abrís Fantasi desde el lanzador de aplicaciones (`Super + Space`).
+
+## Flowtunes
+
+[Flowtunes](https://github.com/omacom/flowtunes) pasa música sin fin del género que elijas, hecha en tu propia máquina por el modelo local de música.
+
+Abrís Flowtunes desde el lanzador de aplicaciones (`Super + Space`).
+
 ## Pinta
 
 [Pinta](https://www.pinta-project.com/) es un editor de imágenes básico, ideal para recortar, cambiar el tamaño y otros retoques simples. Eso sí, no esperes una alternativa a Photoshop. ¡Pero igual tiene Varita Mágica y capas!
@@ -79,9 +97,9 @@ Abrís Signed desde el lanzador de aplicaciones (`Super + Space`), o abrís un P
 
 ## Game Vibes
 
-Game Vibes, en el lanzador de aplicaciones (`Super + Space`), es donde viven los jueguitos de Omarchy: Checkmate, un ajedrez en 3D contra un amigo o contra el rival que trae; Cards, el solitario Klondike; Death Wish, un juego de plataformas de precisión al píxel con diez cuartos llenos de pinches y sierras; y Neon Swarm, un shooter arcade. Cada uno es una sola página web que sigue tu tema. Elegí uno con las flechas y `Enter`, y volvé a la lista con `Esc` desde la pantalla de título de un juego o con `Q` mientras está en pausa. Se abre en pantalla completa: `Super + F` lo pasa a ventana, y `Super + W` lo cierra.
+Game Vibes, en el lanzador de aplicaciones (`Super + Space`), es donde viven los jueguitos de Omarchy: Checkmate, un ajedrez en 3D contra un amigo o contra el rival que trae; Cards, el solitario Klondike; Death Wish, un juego de plataformas de precisión al píxel con diez cuartos llenos de pinches y sierras; y Neon Swarm, un shooter arcade. Cada uno es una sola página web que sigue tu tema. Elegí uno con las flechas y `Enter`, y volvé a la lista con `Esc` desde la pantalla de título de un juego o con `Q` mientras está en pausa. Se abre en pantalla completa: `Super + F` lo pasa a ventana, y `Super + W` lo cierra. Apretá `N` en la lista para empezar un juego nuevo con tu agente, o `V` sobre un juego para abrirlo con el chat del agente al lado y seguir trabajándolo en vivo.
 
-Los juegos que hacés con un agente también aparecen acá: elegí _Creá algo genial → Juego_ en el panel de agentes y describí uno, o nombrá un juego que ya está en Game Vibes para seguir trabajando en él. El agente lo copia a `~/Games/vibes`, donde es tuyo para cambiarlo, y lo abre cuando termina. Esa copia la podés hacer vos con `omarchy games vibes copy <game>`. Un juego que comparte otra persona se instala como un tema: elegí _Instalar > Juegos > Game Vibes_ y pegá su dirección de git, o ejecutá `omarchy games vibes install <git-repo-url>`. _Eliminar > Juegos_ lo saca de nuevo, y _Actualizar > Juegos Game Vibes_ trae las versiones nuevas. Los juegos cargan three.js desde la web, así que necesitan conexión para arrancar.
+Los juegos que hacés con un agente también aparecen acá: elegí _Creá algo genial → Juego_ en el panel de agentes y describí uno, o nombrá un juego que ya está en Game Vibes para seguir trabajando en él. El agente lo copia a `~/Games/vibes`, donde es tuyo para cambiarlo, y lo abre cuando termina. Esa copia la podés hacer vos con `omarchy games vibes copy <game>`. Un juego que comparte otra persona se instala como un tema: elegí _Instalar > Juegos > Game Vibes_ y pegá su dirección de git, o ejecutá `omarchy games vibes install <git-repo-url>`. _Eliminar > Juegos_ lo saca de nuevo, y _Actualizar > Juegos Game Vibes_ trae las versiones nuevas. Los juegos usan la copia de three.js que viene con Omarchy, así que se juegan sin conexión.
 
 ## Omacalc
 

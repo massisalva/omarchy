@@ -2,11 +2,11 @@
 
 ## Editores alternativos
 
-Omarchy viene con Plain como editor predeterminado en las instalaciones nuevas y con [Neovim](https://neovim.io/) preinstalado, pero si preferís algo más común y conocido, podés abrir el menú de Omarchy (`Super + Space`) y mirar las opciones en _Instalar > Editor_. Ahí tenemos VSCode, Cursor, Zed, Sublime Text, Helix, Vim y Emacs. Si no encontrás lo que buscás, fijate en _Instalar > Paquete_ si no está como paquete de Arch (y si no, probá _Instalar > AUR_ para buscar en el AUR).
+Omarchy viene con Plain como editor predeterminado en las instalaciones nuevas y con [Neovim](https://neovim.io/) preinstalado, pero si preferís algo más común y conocido, podés abrir el menú de Omarchy (`Super + Space`) y mirar las opciones en _Instalar > Editor_. Ahí tenemos VSCode, Grok Build (antes Cursor), Zed, Sublime Text, Helix, Vim y Emacs. Si no encontrás lo que buscás, fijate en _Instalar > Paquete_ si no está como paquete de Arch (y si no, probá _Instalar > AUR_ para buscar en el AUR).
 
 El editor `vi` original también viene incluido. Ejecutá `vi filename` para editar un archivo en la terminal.
 
-`VSCode`, `Cursor`, `VSCodium` y `Helix` pueden seguir el tema del sistema.
+`VSCode`, `Grok Build`, `VSCodium` y `Helix` pueden seguir el tema del sistema.
 
 Podés definir el editor predeterminado de todo el sistema en `Configurar > Predeterminados > Editor`.
 

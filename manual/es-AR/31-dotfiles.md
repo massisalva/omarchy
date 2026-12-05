@@ -2,7 +2,7 @@
 
 Omarchy se configura sobre todo con los llamados dotfiles que viven en `~/.config`. Esos son tus archivos, para tus cambios. Los archivos que viven en `/usr/share/omarchy` son de Omarchy, y no deberías andar metiéndoles mano. Si necesitás cambiar algo de `/usr/share/omarchy`, lo que conviene es pisar ese valor desde `~/.config`.
 
-Las configuraciones clave se pueden editar directamente desde el menú de Omarchy (`Super + Space`), como _Configurar > Teclado > Atajos de teclado_, _Configurar > Entrada_ y _Configurar > Configuración > [archivo]_. Si lo hacés así, cualquier proceso que tenga que reiniciarse después de editar la configuración se reinicia solo cuando salís del editor (Neovim por defecto — ¡`:wq`, acordate! —, pero lo podés cambiar en _Configurar > Predeterminados > Editor_).
+Las configuraciones clave se pueden editar directamente desde el menú de Omarchy (`Super + Space`), como _Configurar > Teclado > Atajos de teclado_, _Configurar > Entrada_ y _Configurar > Configuración > [archivo]_. Si lo hacés así, cualquier proceso que tenga que reiniciarse después de editar la configuración se reinicia solo cuando cerrás el editor (Plain en las instalaciones nuevas, Neovim en las máquinas instaladas antes de la 4.6; lo podés cambiar en _Configurar > Predeterminados > Editor_).
 
 Esta es una lista de los archivos clave de `~/.config` y de lo que controla cada uno:
 

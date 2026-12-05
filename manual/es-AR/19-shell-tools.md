@@ -8,7 +8,7 @@ Además de las herramientas estándar de Linux, Omarchy trae un montón de herra
 
 Con `Ctrl + R` usás fzf para buscar en tu historial de comandos.
 
-Neovim también usa esta herramienta cuando escribís `Space Space`.
+Neovim trae un buscador difuso de archivos del mismo tipo en `Space Space`.
 
 El manual completo está en `man fzf`.
 
