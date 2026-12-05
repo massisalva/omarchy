@@ -177,6 +177,8 @@ Para cambiar el tamaño se usan las dos teclas a la derecha del 0, tengan impres
 
 Cambiá o agregá atajos en `~/.config/hypr/bindings.lua`.
 
+En la edición China, los atajos de los servicios que no funcionan en China continental abren sus reemplazos locales: `Super + Shift + A` abre DeepSeek, `Super + Shift + Alt + A` Qwen, `Super + Shift + Y` Bilibili, `Super + Shift + S` Amap y `Super + Shift + X` Weibo. Ahí quedan sin asignar los atajos de Spotify, Signal, HEY, WhatsApp, Google Messages y Google Photos.
+
 ## Portapapeles universal
 
 | Atajo                  | Función              |
@@ -330,6 +332,7 @@ Estas funciones se tienen que ejecutar dentro de una sesión de Tmux.
 | ------- | -------- |
 | `tdl <ai> [<second_ai>]` | Crear una distribución de desarrollo con editor, IA y terminal |
 | `tdlm <ai> [<second_ai>]` | Crear una distribución de desarrollo por subcarpeta |
+| `tds` | Crear un cuadrado de desarrollo con editor, visor de diferencias, terminal y opencode |
 | `tsl <count> <command>` | Crear una distribución de enjambre con varios paneles |
 
 ## Terminal Ghostty
@@ -389,7 +392,7 @@ La terminal Ghostty se instala desde _Instalar > Terminal_ en el menú de Omarch
 
 ## Emojis rápidos
 
-Podés usar `Super + Ctrl + E` para abrir un selector completo de emojis que deja la elección en el portapapeles, o usar estos accesos rápidos. La pista es la palabra en inglés que explica la letra.
+Podés usar `Super + Ctrl + E` para abrir un selector completo de emojis que escribe lo que elegiste directo en la app donde estás, o usar estos accesos rápidos. La pista es la palabra en inglés que explica la letra.
 
 | Atajo       | EM | Pista       |
 | ------------ | -- | ---------- |

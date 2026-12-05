@@ -7,6 +7,7 @@ Todo lo que podés capturar de la pantalla sale de la tecla Print Screen. La tec
 | `Print Screen` | Captura de pantalla |
 | `Super + Ctrl + Alt + C` | Captura de pantalla |
 | `Alt + Print Screen` | Grabar pantalla (o detener la grabación en curso) |
+| `Super + Shift + Ctrl + Alt + C` | Grabar pantalla sin audio, sin pasar por el menú (apretá otra vez para detener) |
 | `Super + Print Screen` | Selector de color |
 | `Super + Ctrl + Print Screen` | Extraer el texto de una zona |
 | `Super + Ctrl + C` | Menú de captura |
@@ -41,9 +42,9 @@ Estos atajos existen solo mientras Omasnap está abierto, así que no pueden cho
 
 ## Grabación de pantalla
 
-`Alt + Print Screen` abre _Acciones > Capturar > Grabar pantalla_, que te pregunta qué querés en la pista de audio: sin audio, audio del escritorio, escritorio más micrófono, o escritorio más micrófono más webcam. Esta última aparece solo si de verdad tenés una cámara conectada. Elegí una y el selector de grabación de Omarchy te deja marcar una zona o hacer clic en una ventana o un monitor.
+`Alt + Print Screen` abre _Acciones > Capturar > Grabar pantalla_, que te pregunta qué querés en la pista de audio: sin audio, audio del escritorio, escritorio más micrófono, o escritorio más micrófono más webcam. Esta última aparece solo si de verdad tenés una cámara conectada. Elegí una y el selector de grabación de Omarchy te deja marcar una zona o hacer clic en una ventana o un monitor. Para saltear el menú y grabar sin audio en el momento, apretá `Super + Shift + Ctrl + Alt + C`.
 
-La grabación usa gpu-screen-recorder, que codifica en la GPU a 60fps y, si no le queda otra, pasa a la CPU; en las GPU que no soporta, como las de Apple Silicon, Omarchy graba con wf-recorder. El resultado es un MP4 en `~/Videos`, con un nombre como `screenrecording-2026-08-13_14-22-05.mp4`. Configurá `OMARCHY_SCREENRECORD_DIR` para cambiarlo — pero ojo: a diferencia de la carpeta de capturas, esta tiene que existir de antes, o la grabación no arranca.
+La grabación usa gpu-screen-recorder, que codifica en la GPU a 60fps y, si no le queda otra, pasa a la CPU. Todo lo que pasa de 4K se graba en 4K, así el archivo se reproduce en cualquier lado. En las GPU que no soporta, como las de Apple Silicon, Omarchy graba con wf-recorder. El resultado es un MP4 en `~/Videos`, con un nombre como `screenrecording-2026-08-13_14-22-05.mp4`. Configurá `OMARCHY_SCREENRECORD_DIR` para cambiarlo — pero ojo: a diferencia de la carpeta de capturas, esta tiene que existir de antes, o la grabación no arranca.
 
 Mientras grabás, aparece un indicadorcito en la barra. Hacé clic ahí para detener. También podés detenerla con `Alt + Print Screen` otra vez, o con la opción _Detener grabación de pantalla_ en _Acciones > Capturar > Grabar pantalla_, que aparece solo mientras hay algo grabándose.
 

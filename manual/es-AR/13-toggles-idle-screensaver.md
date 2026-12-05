@@ -40,9 +40,9 @@ Los marcadores llevan el nombre del estado apagado — `screensaver-off`, `suspe
 
 ### Indicadores en la barra
 
-Cuando un modo está prendido, aparece un glifito en el medio de la barra superior, al lado del reloj. Es el widget de indicadores, y muestra grabación de pantalla, recordatorios pendientes, luz nocturna, no molestar y mantener activo, más avisos mientras está activado sudo sin contraseña o hay alguien conectado a una sesión remota.
+Cuando un modo está prendido, aparece un glifito en el medio de la barra superior, al lado del reloj. Es el widget de indicadores, y muestra grabación de pantalla, recordatorios pendientes, luz nocturna, no molestar y mantener activo, más avisos mientras está activado sudo sin contraseña o el inicio sin contraseña, o hay alguien conectado a una sesión remota.
 
-Los indicadores apagados están ocultos. Pasá el cursor por cualquier parte de la barra y aparecen atenuados, así podés hacer clic en uno para prenderlo sin saberte el atajo. Si hacés clic en uno prendido, se apaga. Si preferís verlos todos siempre, poné `alwaysShow` en `true` en la entrada `omarchy.indicators` de `~/.config/omarchy/shell.json` — mirá [la barra superior](05-the-top-bar.md) para ver cómo se configuran los widgets de la barra.
+Los indicadores apagados están ocultos. Pasá el cursor justo al lado de los prendidos, donde irían los ocultos, y aparecen atenuados, así podés hacer clic en uno para prenderlo sin saberte el atajo. Si hacés clic en uno prendido, se apaga. Si preferís verlos todos siempre, poné `alwaysShow` en `true` en la entrada `omarchy.indicators` de `~/.config/omarchy/shell.json` — mirá [la barra superior](05-the-top-bar.md) para ver cómo se configuran los widgets de la barra.
 
 ### Luz nocturna
 

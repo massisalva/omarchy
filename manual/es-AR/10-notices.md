@@ -10,7 +10,7 @@ Las tarjetas ofrecen lo que traen: _Copiar código_ para los códigos de verific
 
 `Super + ,` descarta la notificación más nueva, o abre lo que señala cuando lo ofrece; `Super + Alt + ,` descarta solo la última, `Super + Shift + ,` las descarta todas y `Super + Shift + Alt + ,` abre el historial. Para usarlas sin el mouse, apretá `Super + Ctrl + ,`. Se selecciona la notificación más nueva y sus botones se numeran: apretá un número para usar uno, `Enter` para hacer clic en la notificación, `↑` y `↓` para moverte entre notificaciones, `Delete` para descartar una y `Esc` para devolver el teclado. También lo suelta sola después de unos segundos sin actividad.
 
-Silenciar las notificaciones las retiene, salvo las confirmaciones del propio Omarchy, las alertas de emergencia y los códigos de verificación, que pediste hace un momento. Volvé a mostrar las últimas, retenidas o no, con `Super + Shift + Alt + ,`. El historial se guarda por un día.
+Silenciar las notificaciones las retiene, salvo las confirmaciones del propio Omarchy, las alertas de emergencia y los códigos de verificación, que pediste hace un momento. Mientras una ventana está en pantalla completa en esa pantalla, las notificaciones se retienen igual, así no se interrumpe un juego o un video. Volvé a mostrar las últimas, retenidas o no, con `Super + Shift + Alt + ,`. El historial se guarda por un día.
 
 ## Avisos con atajo
 
@@ -27,6 +27,8 @@ Silenciar las notificaciones las retiene, salvo las confirmaciones del propio Om
  ![notice-weather](images/notice-weather.webp)
 
 La ubicación se detecta a partir de tu dirección IP, que suele ser bastante precisa, aunque no siempre. Podés fijarla con `omarchy weather location --set Malibu`, o ser exacto agregando coordenadas: `omarchy weather location --set Malibu 34.0259,-118.7798`. Ejecutá `omarchy weather location` solo para ver dónde cree que estás, y `--clear` para volver a la detección automática.
+
+Las unidades siguen el país del lugar fijado, si hay uno guardado, y al elegir una sugerencia de la búsqueda se guarda su país. Desde la CLI, pasá un código de dos letras: `omarchy weather location --set Melbourne -37.8136,144.9631 --country AU` deja Melbourne en °C en una sesión `en_US`, aunque wttr.in no esté disponible. Sin un país guardado, las unidades siguen el país que informa wttr.in y, si no, el idioma de la sesión.
 
 ### Batería
 

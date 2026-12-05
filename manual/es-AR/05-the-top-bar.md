@@ -6,9 +6,9 @@ También es la única parte del escritorio que está siempre en pantalla, así q
 
 ## Qué trae por defecto
 
-La barra tiene tres secciones. A la izquierda están el logo de Omarchy (que abre el menú) y los indicadores de espacios de trabajo. En el centro tenés los indicadores de estado, el reloj, Elsewhen (un reloj mundial), el clima y una insignia de actualización de Omarchy. A la derecha: la bandeja del sistema, la distribución de teclado (cuando hay más de una distribución o método de entrada configurado), agentes, bluetooth, red, audio, pantalla y energía.
+La barra tiene tres secciones. A la izquierda están el logo de Omarchy (que abre el menú) y los indicadores de espacios de trabajo. En el centro tenés los indicadores de estado, el reloj, Elsewhen (un reloj mundial), el clima y una insignia de actualización de Omarchy. A la derecha: la bandeja del sistema, la distribución de teclado (cuando hay más de una distribución o método de entrada configurado), agentes, bluetooth, audio, red, pantalla y energía.
 
-Algunos aparecen solo cuando tienen algo para decir. La distribución de teclado aparece solo si configuraste más de una distribución o método de entrada. La insignia de actualización aparece solo cuando hay una actualización de Omarchy esperando.
+Algunos aparecen solo cuando tienen algo para decir. La distribución de teclado aparece solo si configuraste más de una distribución o método de entrada. La insignia de actualización aparece solo cuando hay una actualización de Omarchy esperando. Hay dos widgets más a la derecha que aparecen solo cuando corresponde: uno de cámara mientras la webcam está en uso, con gamma, contraste y saturación para su imagen, y uno del Shure MV7+ mientras ese micrófono está conectado.
 
 ## A hacer clic
 
@@ -55,8 +55,8 @@ Los paneles no son solo para mirar. Ahí es donde hacés las cosas de verdad:
 - **Audio** tiene un deslizador de volumen general, un selector de dispositivo de salida y un mezclador por aplicación, así podés bajarle el volumen a esa pestaña del navegador sin tocar todo lo demás.
 - **Red** busca redes Wi-Fi, muestra la intensidad de la señal, se conecta y te deja elegir un proveedor de DNS.
 - **Bluetooth** lista tus dispositivos con conectar/desconectar y nivel de batería.
-- **Energía** muestra estadísticas de la batería, grafica las últimas 24 horas de nivel de batería y tiempo enchufada (pasá el cursor por una hora para ver qué consumió) junto con el tiempo de pantalla prendida, limita la carga para cuidar la batería, cambia de perfil de energía (recuerda una elección distinta para batería y para enchufado) y muestra algo de información del sistema.
-- **Pantalla** trae un deslizador de brillo, tamaño de texto, escalas predefinidas para el monitor y — cuando tenés más de una pantalla — controles por monitor. Mirá [monitores](33-monitors.md) para la historia completa.
+- **Energía** muestra la carga, la capacidad y la salud de la batería, grafica las últimas 24 horas de nivel de batería y tiempo enchufada (pasá el cursor por una hora para ver qué consumió) junto con el tiempo de pantalla prendida, muestra cuánta batería gastó la última suspensión, limita la carga para cuidar la batería (con una carga única al 100 % para cuando viajás) y cambia de perfil de energía (recuerda una elección distinta para batería y para enchufado).
+- **Pantalla** muestra una pantalla por vez, con su brillo, tamaño de texto, escala, resolución y frecuencia de actualización. Con más de una pantalla, abajo hay un mapa que las muestra todas en sus tamaños relativos: arrastrá una al lado de otra para acomodarlas, hacé clic derecho en una para rotarla, o cambiá toda la configuración entre Extender y Duplicar. Mirá [monitores](33-monitors.md) para la historia completa.
 - **Reloj** abre una grilla del mes con números de semana ISO y botones para cambiar de mes.
 - **Reloj mundial** tiene una fila por ciudad, con su clima y cómo le va yendo el día. La búsqueda encuentra pueblos y ciudades además de zonas horarias, así que Fort Lauderdale es Fort Lauderdale y no Nueva York. Si la línea de arriba nombra la ciudad equivocada, hacé clic y decí dónde estás; si elegís un lugar con otra zona horaria, el reloj del sistema también se mueve ahí, algo práctico cuando viajás. Pasá el mouse por una ciudad y hacé clic en el botón de persona para decir quién vive ahí: nombres comunes, o usuarios de GitHub con `@` para que aparezcan sus caras.
 
@@ -76,7 +76,7 @@ Si desinstalás cualquiera de los dos servicios, su widget desaparece de la barr
 
 ## Indicadores
 
-El grupito del centro es el widget de indicadores. Son glifos de estado para los modos que activaste: no molestar, luz nocturna, un [recordatorio](09-reminders.md) pendiente, una grabación de pantalla en curso y mantener activo, más avisos mientras está activado sudo sin contraseña o hay alguien conectado a una sesión remota. Se prenden cuando el modo está activo y, si no, no molestan — pasá el cursor justo al lado, donde irían los apagados, para verlos. Hacer clic en un indicador activa o desactiva ese modo. Hay uno más que solo muestra estado: una sesión remota se prende en rojo mientras alguien está conectado a esta máquina por gliff.
+El grupito del centro es el widget de indicadores. Son glifos de estado para los modos que activaste: no molestar, luz nocturna, un [recordatorio](09-reminders.md) pendiente, una grabación de pantalla en curso y mantener activo, más avisos en rojo mientras está activado sudo sin contraseña o el [inicio sin contraseña](48-security.md#passwordless-login). Se prenden cuando el modo está activo y, si no, no molestan — pasá el cursor justo al lado, donde irían los apagados, para verlos. Hacer clic en un indicador activa o desactiva ese modo. Hay uno más que solo muestra estado: una sesión remota se prende en rojo mientras alguien está conectado a esta máquina por gliff.
 
 Si preferís que estén siempre visibles, poné `alwaysShow` en `true` en el widget. Y si solo te interesan algunos, listá los que querés en `items`: `["Dnd", "Reminder", "NightLight"]`. Podés tener más de un widget de indicadores, así cada sección muestra un grupo distinto.
 
