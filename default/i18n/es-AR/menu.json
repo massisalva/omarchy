@@ -23,9 +23,6 @@
   "update": {
     "label": "Actualizar"
   },
-  "about": {
-    "label": "Acerca de"
-  },
   "system": {
     "label": "Sistema"
   },
@@ -58,18 +55,6 @@
   },
   "learn.hyprland": {
     "label": "Hyprland"
-  },
-  "learn.arch": {
-    "label": "Arch"
-  },
-  "learn.neovim": {
-    "label": "Neovim"
-  },
-  "learn.bash": {
-    "label": "Bash"
-  },
-  "learn.tmux-keybindings": {
-    "label": "Tmux"
   },
   "learn.herdr-keybindings": {
     "label": "Herdr"
@@ -176,9 +161,6 @@
   "setup.input": {
     "label": "Entrada"
   },
-  "setup.language": {
-    "label": "Idioma"
-  },
   "setup.network": {
     "label": "Red"
   },
@@ -202,55 +184,6 @@
   },
   "setup.default": {
     "label": "Predeterminados"
-  },
-  "setup.default.agent": {
-    "label": "Agente",
-    "title": "Agente predeterminado"
-  },
-  "setup.default.agent.agy": {
-    "label": "Antigravity"
-  },
-  "setup.default.agent.claude": {
-    "label": "Claude"
-  },
-  "setup.default.agent.codex": {
-    "label": "Codex"
-  },
-  "setup.default.agent.copilot": {
-    "label": "Copilot"
-  },
-  "setup.default.agent.crush": {
-    "label": "Crush"
-  },
-  "setup.default.agent.cursor-agent": {
-    "label": "Cursor CLI"
-  },
-  "setup.default.agent.grok": {
-    "label": "Grok"
-  },
-  "setup.default.agent.hermes": {
-    "label": "Hermes"
-  },
-  "setup.default.agent.kimi": {
-    "label": "Kimi"
-  },
-  "setup.default.agent.muse": {
-    "label": "Muse Code"
-  },
-  "setup.default.agent.omp": {
-    "label": "omp"
-  },
-  "setup.default.agent.openclaw": {
-    "label": "OpenClaw"
-  },
-  "setup.default.agent.opencode": {
-    "label": "OpenCode"
-  },
-  "setup.default.agent.ori": {
-    "label": "Ori"
-  },
-  "setup.default.agent.pi": {
-    "label": "Pi"
   },
   "setup.default.browser": {
     "label": "Navegador",
@@ -314,7 +247,7 @@
     "label": "VSCode"
   },
   "setup.default.editor.cursor": {
-    "label": "Cursor"
+    "label": "Grok Build"
   },
   "setup.default.editor.zed": {
     "label": "Zed"
@@ -381,12 +314,6 @@
   },
   "setup.config.xcompose": {
     "label": "XCompose"
-  },
-  "setup.direct-boot": {
-    "label": "Arranque directo"
-  },
-  "setup.reset": {
-    "label": "Restablecer equipo"
   },
   "install.package": {
     "label": "Paquete"
@@ -481,9 +408,6 @@
   "install.service.dropbox": {
     "label": "Dropbox"
   },
-  "install.service.spotify": {
-    "label": "Spotify"
-  },
   "install.service.signal": {
     "label": "Signal"
   },
@@ -505,14 +429,11 @@
   "install.service.microsoft": {
     "label": "Microsoft"
   },
-  "install.service.chromium-account": {
-    "label": "Cuenta de Chromium"
-  },
   "install.editor.vscode": {
     "label": "VSCode"
   },
   "install.editor.cursor": {
-    "label": "Cursor"
+    "label": "Grok Build"
   },
   "install.editor.zed": {
     "label": "Zed"
@@ -541,33 +462,6 @@
   "install.terminal.kitty": {
     "label": "Kitty"
   },
-  "install.ai.chatgpt": {
-    "label": "ChatGPT Desktop"
-  },
-  "install.ai.claude": {
-    "label": "Claude Desktop"
-  },
-  "install.ai.grok-bot": {
-    "label": "Grok Bot"
-  },
-  "install.ai.hermes": {
-    "label": "Hermes Desktop"
-  },
-  "install.ai.lm-studio": {
-    "label": "LM Studio"
-  },
-  "install.ai.ollama": {
-    "label": "Ollama"
-  },
-  "install.ai.openclaw": {
-    "label": "OpenClaw"
-  },
-  "install.ai.perplexity": {
-    "label": "Perplexity"
-  },
-  "install.ai.t3-code": {
-    "label": "T3 Code"
-  },
   "install.gaming.steam": {
     "label": "Steam"
   },
@@ -593,7 +487,7 @@
     "label": "Lutris"
   },
   "install.gaming.heroic": {
-    "label": "Heroic (Epic Games)"
+    "label": "Heroic Launcher"
   },
   "install.gaming.retro-launcher": {
     "label": "Lanzador RetroArch"
@@ -721,9 +615,6 @@
   "remove.security.sudoless-docker": {
     "label": "Docker sin sudo"
   },
-  "remove.ai.hermes": {
-    "label": "Hermes Desktop"
-  },
   "remove.browser.chrome": {
     "label": "Chrome"
   },
@@ -754,35 +645,11 @@
   "remove.service.ssh-agent": {
     "label": "Agente SSH"
   },
-  "remove.ai.chatgpt": {
-    "label": "ChatGPT Desktop"
-  },
-  "remove.ai.claude": {
-    "label": "Claude Desktop"
-  },
   "remove.dictation.superwhisper": {
     "label": "Superwhisper"
   },
   "remove.dictation.voxtype": {
     "label": "Voxtype"
-  },
-  "remove.ai.grok-bot": {
-    "label": "Grok Bot"
-  },
-  "remove.ai.lm-studio": {
-    "label": "LM Studio"
-  },
-  "remove.ai.ollama": {
-    "label": "Ollama"
-  },
-  "remove.ai.openclaw": {
-    "label": "OpenClaw"
-  },
-  "remove.ai.perplexity": {
-    "label": "Perplexity"
-  },
-  "remove.ai.t3-code": {
-    "label": "T3 Code"
   },
   "remove.gaming.steam": {
     "label": "Steam"
@@ -809,7 +676,7 @@
     "label": "Lutris"
   },
   "remove.gaming.heroic": {
-    "label": "Heroic (Epic Games)"
+    "label": "Heroic Launcher"
   },
   "remove.development.rails": {
     "label": "Ruby on Rails"
@@ -904,9 +771,6 @@
   "update.password": {
     "label": "Contraseña"
   },
-  "update.timezone": {
-    "label": "Zona horaria"
-  },
   "update.time": {
     "label": "Hora"
   },
@@ -934,9 +798,6 @@
   "update.config.hyprsunset": {
     "label": "Hyprsunset"
   },
-  "update.config.plymouth": {
-    "label": "Plymouth"
-  },
   "update.config.tmux": {
     "label": "Tmux"
   },
@@ -954,12 +815,6 @@
   },
   "update.hardware.trackpad": {
     "label": "Touchpad"
-  },
-  "update.password.drive": {
-    "label": "Cifrado del disco"
-  },
-  "update.password.user": {
-    "label": "Usuario"
   },
   "appearance": {
     "label": "Apariencia"
@@ -1111,12 +966,6 @@
   "appearance.dock": {
     "label": "Dock"
   },
-  "appearance.dock.autohide": {
-    "label": "Autoocultar dock"
-  },
-  "appearance.dock.always-on": {
-    "label": "Dock fijo"
-  },
   "appearance.dock.position": {
     "label": "Posición del dock"
   },
@@ -1144,9 +993,6 @@
   },
   "appearance.workspace-layout.floating": {
     "label": "Flotante"
-  },
-  "appearance.unlock": {
-    "label": "Desbloqueo"
   },
   "trigger.toggle.idle-lock-on": {
     "label": "Mantener activo"
@@ -1221,10 +1067,12 @@
     "label": "No duplicar"
   },
   "trigger.hardware.hybrid-gpu-on": {
-    "label": "GPU híbrida"
+    "label": "Pasar a dGPU",
+    "description": "Activar la GPU dedicada (híbrida)"
   },
   "trigger.hardware.hybrid-gpu-off": {
-    "label": "GPU integrada"
+    "label": "Pasar a iGPU",
+    "description": "Usar solo la GPU integrada"
   },
   "trigger.hardware.touchpad-on": {
     "label": "Encender touchpad"
@@ -1237,36 +1085,6 @@
   },
   "trigger.hardware.touchscreen-off": {
     "label": "Apagar táctil"
-  },
-  "setup.default.agent.amp": {
-    "label": "Amp"
-  },
-  "setup.default.agent.commandcode": {
-    "label": "Command Code"
-  },
-  "setup.default.agent.devin": {
-    "label": "Devin CLI"
-  },
-  "setup.default.agent.dsh": {
-    "label": "DeepSeek Harness"
-  },
-  "setup.default.agent.freebuff": {
-    "label": "Freebuff"
-  },
-  "setup.default.agent.kilo": {
-    "label": "Kilo"
-  },
-  "setup.default.agent.kiro-cli": {
-    "label": "Kiro CLI"
-  },
-  "setup.default.agent.mcode": {
-    "label": "MiniMax Code"
-  },
-  "setup.default.agent.qwen": {
-    "label": "Qwen Code"
-  },
-  "setup.config.git": {
-    "label": "Git"
   },
   "update.kernel": {
     "label": "Kernel"
@@ -1283,22 +1101,412 @@
   "setup.keyboard.input-methods": {
     "label": "Métodos de entrada"
   },
-  "install.ai.amp": {
-    "label": "Amp Desktop"
-  },
-  "install.ai.herdr": {
-    "label": "Herdr Desktop"
-  },
   "install.service.notion": {
     "label": "Notion"
-  },
-  "remove.ai.amp": {
-    "label": "Amp Desktop"
   },
   "remove.dictation.hex": {
     "label": "Hex"
   },
   "setup.default.dictation.hex": {
     "label": "Hex"
+  },
+  "appearance.dock.visibility.always": {
+    "label": "Mostrar dock"
+  },
+  "appearance.dock.visibility.first-app": {
+    "label": "Ocultar con apps"
+  },
+  "appearance.dock.visibility.hidden": {
+    "label": "Ocultar dock"
+  },
+  "appearance.dock.visibility": {
+    "label": "Visibilidad"
+  },
+  "appearance.dock.visibility.off": {
+    "label": "Desactivar dock"
+  },
+  "appearance.icons": {
+    "label": "Íconos"
+  },
+  "install.ai.cli.amp": {
+    "label": "Amp"
+  },
+  "install.ai.cli.antigravity": {
+    "label": "Antigravity"
+  },
+  "install.ai.cli.claude": {
+    "label": "Claude Code"
+  },
+  "install.ai.cli.codex": {
+    "label": "Codex"
+  },
+  "install.ai.cli.copilot": {
+    "label": "GitHub Copilot"
+  },
+  "install.ai.cli.crush": {
+    "label": "Crush"
+  },
+  "install.ai.cli.cursor": {
+    "label": "Cursor CLI"
+  },
+  "install.ai.cli.deepseek": {
+    "label": "DeepSeek Harness"
+  },
+  "install.ai.cli.devin": {
+    "label": "Devin"
+  },
+  "install.ai.cli.freebuff": {
+    "label": "Freebuff"
+  },
+  "install.ai.cli.grok": {
+    "label": "Grok Build"
+  },
+  "install.ai.cli.kilo": {
+    "label": "Kilo"
+  },
+  "install.ai.cli.kimi": {
+    "label": "Kimi Code"
+  },
+  "install.ai.cli": {
+    "label": "CLI"
+  },
+  "install.ai.cli.minimax": {
+    "label": "MiniMax Code"
+  },
+  "install.ai.cli.muse": {
+    "label": "Muse Code"
+  },
+  "install.ai.cli.oh-my-pi": {
+    "label": "Oh My Pi"
+  },
+  "install.ai.cli.ollama": {
+    "label": "Ollama"
+  },
+  "install.ai.cli.opencode": {
+    "label": "OpenCode"
+  },
+  "install.ai.cli.ori": {
+    "label": "Ori"
+  },
+  "install.ai.cli.qwen": {
+    "label": "Qwen Code"
+  },
+  "install.ai.desktop.amp": {
+    "label": "Amp Desktop"
+  },
+  "install.ai.desktop.antigravity": {
+    "label": "Antigravity Desktop"
+  },
+  "install.ai.desktop.chatgpt": {
+    "label": "ChatGPT Desktop"
+  },
+  "install.ai.desktop.claude": {
+    "label": "Claude Desktop"
+  },
+  "install.ai.desktop.grok-bot": {
+    "label": "Grok Bot"
+  },
+  "install.ai.desktop.herdr": {
+    "label": "Herdr Desktop"
+  },
+  "install.ai.desktop.hermes": {
+    "label": "Hermes Desktop"
+  },
+  "install.ai.desktop": {
+    "label": "Escritorio"
+  },
+  "install.ai.desktop.lm-studio": {
+    "label": "LM Studio"
+  },
+  "install.ai.desktop.openclaw": {
+    "label": "OpenClaw"
+  },
+  "install.ai.desktop.opencode": {
+    "label": "OpenCode Desktop"
+  },
+  "install.ai.desktop.perplexity": {
+    "label": "Perplexity"
+  },
+  "install.ai.desktop.t3-code": {
+    "label": "T3 Code"
+  },
+  "install.browser.chromium": {
+    "label": "Chromium"
+  },
+  "install.browser.ladybird": {
+    "label": "Ladybird"
+  },
+  "install.cli.basecamp": {
+    "label": "Basecamp"
+  },
+  "install.cli.cloudflare": {
+    "label": "Cloudflare"
+  },
+  "install.cli.github": {
+    "label": "GitHub"
+  },
+  "install.cli.hey": {
+    "label": "HEY"
+  },
+  "install.cli.hunk": {
+    "label": "Hunk"
+  },
+  "install.cli": {
+    "label": "CLI"
+  },
+  "install.gaming.moonlight": {
+    "label": "Moonlight"
+  },
+  "install.gaming.tools": {
+    "description": "MangoHud, Gamescope, GameMode",
+    "label": "Herramientas"
+  },
+  "install.gaming.vibes": {
+    "label": "Game Vibes"
+  },
+  "install.service.dingtalk": {
+    "label": "DingTalk"
+  },
+  "install.service.wechat": {
+    "label": "WeChat"
+  },
+  "install.style.font.maple": {
+    "label": "Maple Mono CN"
+  },
+  "install.style.icons": {
+    "label": "Íconos"
+  },
+  "remove.ai.cli.amp": {
+    "label": "Amp"
+  },
+  "remove.ai.cli.antigravity": {
+    "label": "Antigravity"
+  },
+  "remove.ai.cli.claude": {
+    "label": "Claude Code"
+  },
+  "remove.ai.cli.codex": {
+    "label": "Codex"
+  },
+  "remove.ai.cli.copilot": {
+    "label": "GitHub Copilot"
+  },
+  "remove.ai.cli.crush": {
+    "label": "Crush"
+  },
+  "remove.ai.cli.cursor": {
+    "label": "Cursor CLI"
+  },
+  "remove.ai.cli.deepseek": {
+    "label": "DeepSeek Harness"
+  },
+  "remove.ai.cli.devin": {
+    "label": "Devin"
+  },
+  "remove.ai.cli.freebuff": {
+    "label": "Freebuff"
+  },
+  "remove.ai.cli.grok": {
+    "label": "Grok Build"
+  },
+  "remove.ai.cli.kilo": {
+    "label": "Kilo"
+  },
+  "remove.ai.cli.kimi": {
+    "label": "Kimi Code"
+  },
+  "remove.ai.cli": {
+    "label": "CLI",
+    "title": "Eliminar"
+  },
+  "remove.ai.cli.minimax": {
+    "label": "MiniMax Code"
+  },
+  "remove.ai.cli.muse": {
+    "label": "Muse Code"
+  },
+  "remove.ai.cli.oh-my-pi": {
+    "label": "Oh My Pi"
+  },
+  "remove.ai.cli.ollama": {
+    "label": "Ollama"
+  },
+  "remove.ai.cli.opencode": {
+    "label": "OpenCode"
+  },
+  "remove.ai.cli.ori": {
+    "label": "Ori"
+  },
+  "remove.ai.cli.qwen": {
+    "label": "Qwen Code"
+  },
+  "remove.ai.desktop.amp": {
+    "label": "Amp Desktop"
+  },
+  "remove.ai.desktop.antigravity": {
+    "label": "Antigravity Desktop"
+  },
+  "remove.ai.desktop.chatgpt": {
+    "label": "ChatGPT Desktop"
+  },
+  "remove.ai.desktop.claude": {
+    "label": "Claude Desktop"
+  },
+  "remove.ai.desktop.grok-bot": {
+    "label": "Grok Bot"
+  },
+  "remove.ai.desktop.hermes": {
+    "label": "Hermes Desktop"
+  },
+  "remove.ai.desktop": {
+    "label": "Escritorio",
+    "title": "Eliminar"
+  },
+  "remove.ai.desktop.lm-studio": {
+    "label": "LM Studio"
+  },
+  "remove.ai.desktop.openclaw": {
+    "label": "OpenClaw"
+  },
+  "remove.ai.desktop.opencode": {
+    "label": "OpenCode Desktop"
+  },
+  "remove.ai.desktop.perplexity": {
+    "label": "Perplexity"
+  },
+  "remove.ai.desktop.t3-code": {
+    "label": "T3 Code"
+  },
+  "remove.browser.chromium": {
+    "label": "Chromium"
+  },
+  "remove.browser.ladybird": {
+    "label": "Ladybird"
+  },
+  "remove.cli.basecamp": {
+    "label": "Basecamp"
+  },
+  "remove.cli.cloudflare": {
+    "label": "Cloudflare"
+  },
+  "remove.cli.github": {
+    "label": "GitHub"
+  },
+  "remove.cli.hey": {
+    "label": "HEY"
+  },
+  "remove.cli.hunk": {
+    "label": "Hunk"
+  },
+  "remove.cli": {
+    "label": "CLI",
+    "title": "Eliminar"
+  },
+  "remove.factory-reset": {
+    "label": "Volver a fábrica"
+  },
+  "remove.gaming.moonlight": {
+    "label": "Moonlight"
+  },
+  "remove.gaming.tools": {
+    "description": "MangoHud, Gamescope, GameMode",
+    "label": "Herramientas"
+  },
+  "remove.gaming.vibes": {
+    "label": "Juego Game Vibes"
+  },
+  "remove.icons": {
+    "label": "Íconos"
+  },
+  "setup.default.browser.ladybird": {
+    "label": "Ladybird"
+  },
+  "setup.default.editor.plain": {
+    "label": "Plain"
+  },
+  "setup.git": {
+    "label": "Git"
+  },
+  "setup.network.dns.alidns": {
+    "label": "AliDNS"
+  },
+  "setup.network.hostname": {
+    "label": "Nombre del equipo"
+  },
+  "setup.region.edition.cn": {
+    "label": "China"
+  },
+  "setup.region.edition": {
+    "description": "Apps, atajos y mirrors de China o globales",
+    "label": "Edición"
+  },
+  "setup.region.edition.global": {
+    "label": "Global"
+  },
+  "setup.region.formats": {
+    "description": "Cómo se escriben fechas, horas, números y unidades",
+    "label": "Formatos"
+  },
+  "setup.region": {
+    "label": "Región"
+  },
+  "setup.region.language": {
+    "label": "Idioma"
+  },
+  "setup.region.timezone": {
+    "label": "Zona horaria"
+  },
+  "setup.security.passwordless-login": {
+    "label": "Inicio sin clave"
+  },
+  "system.about": {
+    "label": "Acerca de"
+  },
+  "system.firmware": {
+    "description": "Reiniciar en la configuración del firmware UEFI",
+    "label": "Reiniciar a BIOS"
+  },
+  "system.snapshots": {
+    "label": "Instantáneas"
+  },
+  "system.snapshots.restore": {
+    "label": "Restaurar"
+  },
+  "update.config.dock": {
+    "label": "Dock"
+  },
+  "update.games": {
+    "label": "Juegos Game Vibes"
+  },
+  "update.icons": {
+    "label": "Íconos extra"
+  },
+  "update.process.browser": {
+    "label": "Navegador"
+  },
+  "appearance.dock.background.auto": {
+    "label": "Dock automático"
+  },
+  "appearance.dock.background.clear": {
+    "label": "Dock transparente"
+  },
+  "appearance.dock.background.glassy": {
+    "label": "Dock esmerilado"
+  },
+  "appearance.dock.background": {
+    "label": "Fondo del dock"
+  },
+  "install.gaming.epic": {
+    "label": "Epic Games"
+  },
+  "remove.gaming.epic": {
+    "label": "Epic Games"
+  },
+  "setup.security.secure-boot": {
+    "label": "Arranque seguro"
+  },
+  "system.tiny": {
+    "label": "Reiniciar en Tiny",
+    "description": "Solo Hyprland, para poca memoria o para volver a entrar. Nada se bloquea al suspender. Hasta ejecutar omarchy system tiny off"
   }
 }

@@ -17,10 +17,12 @@ Desde la terminal, los mismos interruptores son `omarchy toggle <thing>`. Ejecut
 | Salvapantallas | — | `omarchy toggle screensaver` |
 | Sincronizar el tema de [Herdr](https://herdr.dev) | — | `omarchy toggle theme sync` |
 | Barra de menú | `Super + Shift + Space` | `omarchy toggle bar` |
-| Touchpad | `XF86TouchpadToggle` | `omarchy toggle touchpad` |
-| Pantalla táctil | — | `omarchy toggle touchscreen` |
+| Escritorio en pantalla completa (sin barra ni márgenes) | `Super + Ctrl + Alt + F` | `omarchy toggle fullscreen desktop` |
+| Animaciones, desenfoque y sombras | — | `omarchy toggle animations` |
+| Touchpad | `XF86TouchpadToggle` | `omarchy device touchpad` |
+| Pantalla táctil | — | `omarchy device touchscreen` |
 | Suspender | — | `omarchy toggle suspend` |
-| GPU híbrida | — | `omarchy toggle hybrid gpu` |
+| GPU híbrida | — | `omarchy device gpu hybrid` |
 
 Los interruptores de touchpad, pantalla táctil y GPU híbrida están en _Acciones > Hardware_ (`Super + Ctrl + H`) y no en Alternar, porque aparecen solo cuando de verdad tenés ese hardware. Los de touchpad y pantalla táctil sobreviven a una recarga de Hyprland — el nombre del dispositivo desactivado se guarda en un pequeño archivo de estado que Hyprland lee al arrancar para volver a desactivarlo.
 
@@ -38,9 +40,9 @@ Los marcadores llevan el nombre del estado apagado — `screensaver-off`, `suspe
 
 ### Indicadores en la barra
 
-Cuando un modo está prendido, aparece un glifito en el medio de la barra superior, al lado del reloj. Es el widget de indicadores, y muestra dictado, grabación de pantalla, recordatorios pendientes, luz nocturna, no molestar y mantener activo.
+Cuando un modo está prendido, aparece un glifito en el medio de la barra superior, al lado del reloj. Es el widget de indicadores, y muestra grabación de pantalla, recordatorios pendientes, luz nocturna, no molestar y mantener activo, más avisos mientras está activado sudo sin contraseña o el inicio sin contraseña, o hay alguien conectado a una sesión remota.
 
-Los indicadores apagados están ocultos. Pasá el cursor por cualquier parte de la barra y aparecen atenuados, así podés hacer clic en uno para prenderlo sin saberte el atajo. Si hacés clic en uno prendido, se apaga. Si preferís verlos todos siempre, poné `alwaysShow` en `true` en la entrada `omarchy.indicators` de `~/.config/omarchy/shell.json` — mirá [la barra superior](05-the-top-bar.md) para ver cómo se configuran los widgets de la barra.
+Los indicadores apagados están ocultos. Pasá el cursor justo al lado de los prendidos, donde irían los ocultos, y aparecen atenuados, así podés hacer clic en uno para prenderlo sin saberte el atajo. Si hacés clic en uno prendido, se apaga. Si preferís verlos todos siempre, poné `alwaysShow` en `true` en la entrada `omarchy.indicators` de `~/.config/omarchy/shell.json` — mirá [la barra superior](05-the-top-bar.md) para ver cómo se configuran los widgets de la barra.
 
 ### Luz nocturna
 
@@ -63,7 +65,7 @@ Después hacé que hyprsunset arranque al iniciar sesión agregando `o.launch_on
 
 Igual no se pierde nada. Las notificaciones silenciadas quedan retenidas: volvé a mostrar las últimas con `Super + Shift + Alt + ,`. Mirá [avisos](10-notices.md) para el resto.
 
-Hay dos tipos de mensaje que pasan igual: los avisos de confirmación de Omarchy por algo que acabás de hacer ("Theme changed", "Screenshot saved") y las alertas críticas enviadas desde la línea de comandos. Las apps de chat que marcan todo como crítico para meterse delante tuyo no cuentan.
+Hay tres tipos de mensaje que pasan igual: los avisos de confirmación de Omarchy por algo que acabás de hacer ("Theme changed", "Screenshot saved"), las alertas críticas enviadas desde la línea de comandos y los códigos de verificación. Las apps de chat que marcan todo como crítico para meterse delante tuyo no cuentan.
 
 ### Inactividad
 

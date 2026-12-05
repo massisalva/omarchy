@@ -4,7 +4,7 @@
 
 Muchas notebooks vienen con un lector de huellas para autenticarte. Lo podés usar con Omarchy abriendo _Configurar > Seguridad > Huella digital_ en el menú de Omarchy (`Super + Space`).
 
-Eso instala el paquete de huellas, registra tu huella, la verifica y listo: ya podés usar tu huella para desbloquear desde la pantalla de bloqueo (que activás con `Super + Ctrl + L`), entrar en modo sudo y autorizar pedidos del sistema.
+Eso abre una huella en pantalla completa que se va llenando a medida que tocás el sensor. Por detrás, Omarchy instala el paquete de huellas, registra tu huella, la verifica y listo: ya podés usar tu huella para desbloquear desde la pantalla de bloqueo (que activás con `Super + Ctrl + L`), entrar en modo sudo y autorizar pedidos del sistema.
 
 Cuando la pantalla de bloqueo apaga la pantalla, el lector descansa para ahorrar energía, así que despertá la pantalla con cualquier tecla o con el touchpad antes de tocarlo.
 

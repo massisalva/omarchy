@@ -22,33 +22,36 @@ Common commands:
   omarchy theme set <name>    Apply a theme
   omarchy font list           List available fonts
   omarchy screenshot          Take a screenshot
-  omarchy debug               Print debugging information
+  omarchy-debug               Print debugging information
 
 Groups:
   agent          AI coding agents, their usage, and subscription accounts
+  ascii          Text drawn as ASCII art
   audio          Audio input and output controls
   bar            Omarchy shell bar layout and settings
   battery        Battery status helpers
   bluetooth      Bluetooth device controls
-  branch         Omarchy git branch management
+  boot           Boot loader, boot images and snapshot boot entries
   branding       About and screensaver branding
   brightness     Display and keyboard brightness
+  camera         Webcam relay and image tuning
   capture        Screenshots and screen recording
   channel        Omarchy release channel management
-  clipboard      Clipboard helpers
   cmd            Command and shortcut helpers
-  config         System configuration helpers
-  debug          Diagnostics and support logs
+  crash          Crash notification controls
   ...
 ```
+
+Para diagnósticos, ejecutá `omarchy-debug --no-sudo --print` directamente. Muestra los diagnósticos y escribe `/tmp/omarchy-debug.log` sin pedir sudo, también en instalaciones por paquete, donde `omarchy debug` puede fallar con "Unknown Omarchy command".
 
 Y podés meterte en cada grupo:
 
 ```
 ~ ❯ omarchy capture
 Capture commands — Screenshots and screen recording:
+  omarchy capture color                                                                                                                                                                                                    Pick a color from the screen and copy it to the clipboard
   omarchy capture qr                                                                                                                                                                                                       Decode a QR code from a screenshot region
-  omarchy capture screenrecording [--fullscreen] [--with-desktop-audio] [--with-microphone-audio] [--with-webcam] [--webcam-device=<device>] [--webcam-size=<small|medium|large>] [--resolution=<size>] [--stop-recording]  Start or stop screen recording
+  omarchy capture screenrecording [--fullscreen] [--with-desktop-audio] [--with-microphone-audio] [--with-webcam] [--webcam-device=<device>] [--webcam-size=<small|medium|large>] [--resolution=<size>] [--stop-recording] [--status]  Start or stop screen recording
   omarchy capture screenrecording with webcam                                                                                                                                                                              Pick a webcam and start a screen recording with it
   omarchy capture screenshot [smart|region|windows|fullscreen|scroll] [copy|save]                                                                                                                                          Take a screenshot
   omarchy capture text                                                                                                                                                                                                     Extract text from a screenshot region with OCR

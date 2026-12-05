@@ -42,7 +42,7 @@ Abrís Grok con `Super + Shift + Alt + A`.
 
 [WhatsApp](https://www.whatsapp.com/) es uno de los servicios de mensajería más populares del mundo, y la versión web es una gran opción para Linux.
 
-Abrís WhatsApp con `Super + Shift + Alt + G`.
+Abrís WhatsApp con `Super + Shift + Alt + G`. Se abre con la extensión WhatsApp Slim de Omarchy, que hace que siga tu tema y achica la lista de chats cuando la ventana es angosta.
 
 ## Apps de Google
 
@@ -62,6 +62,12 @@ Abrís X con `Super + Shift + X` y vas directo a escribir un posteo nuevo con `S
 
 Abrís YouTube con `Super + Shift + Y`.
 
+## Netflix
+
+[Netflix](https://www.netflix.com/) viene como web app en las instalaciones nuevas.
+
+Abrís Netflix desde el lanzador de aplicaciones (`Super + Space`).
+
 ## Zoom
 
 [Zoom](https://zoom.us/) es el sistema de videollamadas más usado en Estados Unidos. Muy buenas conexiones en todo el mundo. Y se pueden hacer reuniones de 40 minutos sin cuenta paga. Omarchy envuelve el cliente web de Zoom, y los enlaces a reuniones de Zoom se abren directo ahí.
@@ -78,7 +84,7 @@ Abrís Discord desde el lanzador de aplicaciones (`Super + Space`).
 
 Elegí _Instalar > Servicio > Microsoft_ para agregar Outlook, Word, Excel, PowerPoint, Teams y OneDrive como web apps. Cada app tiene su propio lanzador y se abre directamente, con las URLs comerciales de Microsoft 365 y el perfil de navegador que ya tenés. Se abren en las mismas ventanas de navegador que las demás web apps de Omarchy; no instalan el cliente aparte de Teams para Linux.
 
-Sacá el paquete completo con _Eliminar > Servicio > Microsoft_, o apps sueltas con _Eliminar > Web app_. También podés instalar solo las apps que quieras con _Instalar > Web app_.
+Sacá el paquete completo con _Eliminar > Servicios > Microsoft_, o apps sueltas con _Eliminar > Web app_. También podés instalar solo las apps que quieras con _Instalar > Web app_.
 
 Para una nube gubernamental o soberana, editá la URL en la línea `Exec=` del lanzador que corresponda en `~/.local/share/applications/`, como `Microsoft Teams.desktop`, con la URL que te dé tu organización. Escribí cualquier `%` literal de esa línea como `%%`. Los cambios se aplican la próxima vez que la abras. Si volvés a ejecutar el instalador del paquete, sus lanzadores vuelven a las URLs predeterminadas.
 
@@ -88,4 +94,4 @@ Para mantener separados los inicios de sesión del trabajo, agregá una carpeta 
 Exec=omarchy-launch-webapp "https://teams.cloud.microsoft/" --user-data-dir=/absolute/path/to/work-browser-profile
 ```
 
-Reemplazá la carpeta de ejemplo por una ruta absoluta que elijas y usá la misma ruta en los seis lanzadores para que compartan los inicios de sesión del trabajo. Las web apps usan el navegador compatible que tengas elegido en Omarchy, y si el navegador predeterminado no es compatible, usan Chromium.
+Reemplazá la carpeta de ejemplo por una ruta absoluta que elijas y usá la misma ruta en los seis lanzadores para que compartan los inicios de sesión del trabajo. Las web apps usan el navegador compatible que tengas elegido en Omarchy, y si el navegador predeterminado no es compatible, usan Chrome.

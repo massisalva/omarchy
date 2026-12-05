@@ -2,7 +2,7 @@
 
 Podés instalar Omarchy en una sola partición junto a Windows u otras instalaciones.
 
-Este método de instalación también trae cifrado LUKS para la partición por defecto, así que en la práctica no cambia nada respecto del disco completo; solo necesita espacio libre en el disco.
+Este método de instalación también cifra la partición con LUKS, así que en la práctica no cambia nada respecto del disco completo; solo necesita espacio libre en el disco.
 
 ## Hacer lugar en Windows
 
@@ -10,7 +10,7 @@ Para instalar junto a Windows, escribí `disk management` en el menú Inicio y e
 
  ![dual-boot-1](images/dual-boot-1.webp)
 
-Buscá la partición que corresponda, hacé clic derecho y elegí **Shrink Volume**.
+Si Windows usa BitLocker, primero [desactivalo](#bitlocker). Después hacé clic derecho en la partición y elegí **Shrink Volume**.
 
 ![dual-boot-2](images/dual-boot-2.webp)
 
@@ -28,17 +28,24 @@ La instalación de Omarchy es prácticamente igual a la normal. Después de eleg
 
  ![dual-boot-5](images/dual-boot-5.webp)
 
-Confirmá que todo esté bien y esperá a que termine la instalación como siempre. Acá también podrías elegir instalar sin cifrado (no recomendado), igual que en una instalación de disco completo.
+Confirmá que todo esté bien y esperá a que termine la instalación como siempre.
  ![dual-boot-6](images/dual-boot-6.webp)
 
-## Agregar otras instalaciones al gestor de arranque
+## Elegir el sistema al arrancar
 
-Al terminar la instalación de Omarchy, vas a ver que ahora el gestor de arranque predeterminado es Limine. Así que también podés agregarle a Limine opciones para tus otras instalaciones, como Windows.
+Ejecutá `omarchy-boot-backend` para ver qué menú de arranque tenés:
 
-Para agregar otros sistemas operativos, ejecutá `limine-scan` y seguí las instrucciones para agregar las entradas que quieras a tu configuración de Limine. El menú de arranque queda oculto por defecto y arranca Omarchy después de un segundo. Para elegir Windows u otra entrada, apretá cualquier tecla apenas arranca Limine; cuando aparezca el menú, elegí una entrada con las flechas y apretá Enter. Si Omarchy arranca antes de que aprietes una tecla, reiniciá y probá de nuevo. Si activaste _Configurar > Arranque directo_, el firmware se saltea Limine por completo, así que elegí Limine desde el menú de arranque de tu BIOS o volvé a usar _Configurar > Arranque directo_ para sacar la entrada.
+- **`systemd-boot`:** Windows aparece solo en el menú. Si el menú no aparece, mantené apretado `Space` mientras arranca la computadora. Si Windows no está en la lista, elegí Windows Boot Manager desde el menú de arranque propio de tu computadora.
+- **`limine`:** Ejecutá `limine-scan` para agregar Windows al menú. Apretá cualquier tecla apenas arranca Limine para abrir el menú.
 
-## Bitlocker
+## BitLocker
 
-Ojo: este método de instalación no es compatible con Bitlocker, porque Bitlocker cifra todo el disco, no solo la partición. Si te aparece un error que dice que Bitlocker está activado, arrancá Windows, entrá a **Settings -> Privacy & Security -> Device encryption** y desactivá Bitlocker. Descifrar el disco puede tardar un rato.
+El instalador se frena si el disco todavía usa BitLocker. En Windows, desactivá BitLocker en todas las unidades de ese disco desde **Control Panel > BitLocker Drive Encryption**, o desactivá **Settings > Privacy & security > Device encryption**. Esperá a que termine de descifrar antes de achicar el volumen. Suspender BitLocker no alcanza.
 
  ![dual-boot-7](images/dual-boot-7.webp)
+
+Si después volvés a activar BitLocker, arrancá Windows desde el menú de arranque propio de tu computadora y no desde el de Omarchy. Si lo arrancás desde el menú de Omarchy, Windows te pide su clave de recuperación de BitLocker. Y [suspendé BitLocker](48-security.md#windows-and-bitlocker) antes de configurar Secure Boot.
+
+## Reinstalar Windows
+
+Si esta computadora vino con Windows, su clave de producto está guardada en el firmware. Ejecutá `omarchy windows key` para verla, así podés volver a activar Windows si alguna vez lo reinstalás en esta máquina.

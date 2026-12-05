@@ -1,8 +1,8 @@
 # Temas
 
-Omarchy trae veintidós temas hermosos. Podés elegir entre ellos en _Apariencia > Tema_ en el menú de Omarchy (`Super + Space`) o ir directo al selector de temas con `Super + Ctrl + T`.
+Omarchy trae veintitrés temas hermosos. Podés elegir entre ellos en _Apariencia > Tema_ en el menú de Omarchy (`Super + Space`) o ir directo al selector de temas con `Super + Ctrl + T`.
 
-Cada tema le da estilo al escritorio, la terminal, neovim, el monitor de actividad (btop), Chromium y toda la shell de Omarchy: barra superior, menú, notificaciones, OSD y pantalla de bloqueo. (En Obsidian, tenés que elegir a mano el tema de Omarchy en _Apariencia > Temas_ dentro de la app).
+Cada tema le da estilo al escritorio, la terminal, neovim, el monitor de actividad (btop), tu navegador (Chrome, Chromium, Edge o Brave) y toda la shell de Omarchy: barra superior, menú, notificaciones, OSD y pantalla de bloqueo. (En Obsidian, tenés que elegir a mano el tema de Omarchy en _Apariencia > Temas_ dentro de la app).
 
 Los temas traen un conjunto de fondos de pantalla que podés ir cambiando con `Super + Ctrl + W`.
 
@@ -65,63 +65,30 @@ _Catppuccin Latte_
  ![white](../themes/white/preview.png)
 _White_
 
-### Desbloqueos
+ ![last-horizon](../themes/last-horizon/preview.png)
+_Last Horizon_
 
-Los temas también pueden tener una pantalla de desbloqueo propia, que se usa al descifrar el disco durante el arranque. Podés elegir una en _Apariencia > Desbloqueo_. Se ven así:
+ ![lupine](../themes/lupine/preview.png)
+_Lupine_
 
- ![catppuccin](../themes/catppuccin/preview-unlock.png)
-_Catppuccin_
+ ![solitude](../themes/solitude/preview.png)
+_Solitude_
 
- ![catppuccin-latte](../themes/catppuccin-latte/preview-unlock.png)
-_Catppuccin Latte_
+ ![starship](../themes/starship/preview.png)
+_Starship_
 
- ![ethereal](../themes/ethereal/preview-unlock.png)
-_Ethereal_
+### Íconos de las apps
 
- ![everforest](../themes/everforest/preview-unlock.png)
-_Everforest_
+Los íconos del lanzador de apps y del dock se dibujan con los colores de tu tema, así que cambian junto con él. Vienen de un conjunto de íconos, que elegís aparte del tema en _Apariencia > Íconos_, con una vista previa de cada conjunto, igual que cuando elegís un tema:
 
- ![flexoki-light](../themes/flexoki-light/preview-unlock.png)
-_Flexoki Light_
+- _Papercraft_ es el predeterminado: todo lo que viene instalado, dibujado con un mismo estilo. Las apps que se reconocen por su logo, como Chrome, HEY o YouTube, mantienen la forma y toman los colores del tema.
+- _Arcade_ dibuja las mismas apps en pixel art de 8 bits, como lo haría una consola de juegos vieja.
+- _Original_ muestra cada app con el ícono que le dio quien la hizo.
 
- ![gruvbox](../themes/gruvbox/preview-unlock.png)
-_Gruvbox_
+Podés instalar un conjunto de íconos que hizo otra persona con _Instalar > Estilo > Íconos_ (u `omarchy icons install <git url>`), y sacarlo de nuevo en _Eliminar > Íconos_. _Actualizar > Íconos extra_ trae la última versión de los conjuntos que tenés instalados.
 
- ![hackerman](../themes/hackerman/preview-unlock.png)
-_Hackerman_
+Para armar el tuyo, poné tus íconos en `~/.config/omarchy/icons/<nombre>/`, un archivo por app, con el nombre de la línea `Icon=` del archivo `.desktop` de la app. Un archivo que termina en `.svg` se muestra tal cual. Uno que termina en `.svg.tpl` se dibuja con los colores del tema: escribí `{{ icon_main }}`, `{{ icon_mark }}`, `{{ icon_paper }}`, `{{ icon_body }}`, `{{ icon_edge }}`, `{{ icon_ink }}`, `{{ icon_shadow }}`, `{{ icon_red }}` o `{{ icon_orange }}` donde va un color. El conjunto predeterminado, en `/usr/share/omarchy/icons/papercraft/`, es un buen punto de partida. Agregá un `preview.png` para mostrar tu conjunto en el selector; si no lo tiene, Omarchy arma una vista previa con tus íconos. Para cambiar un solo ícono del conjunto predeterminado, poné tu versión en `~/.config/omarchy/icons/papercraft/`.
 
- ![jade-horse](../themes/jade-horse/preview-unlock.png)
-_Jade Horse_
+### Arranque e inicio de sesión
 
- ![kanagawa](../themes/kanagawa/preview-unlock.png)
-_Kanagawa_
-
- ![lumon](../themes/lumon/preview-unlock.png)
-_Lumon_
-
- ![matte-black](../themes/matte-black/preview-unlock.png)
-_Matte Black_
-
-![miasma](../themes/miasma/preview-unlock.png)
-_Miasma_
-
- ![nord](../themes/nord/preview-unlock.png)
-_Nord_
-
- ![retro-82](../themes/retro-82/preview-unlock.png)
-_Retro 82_
-
- ![ristretto](../themes/ristretto/preview-unlock.png)
-_Ristretto_
-
-![rose-pine](../themes/rose-pine/preview-unlock.png)
-_Rose Pine_
-
- ![tokyo-night](../themes/tokyo-night/preview-unlock.png)
-_Tokyo Night_
-
- ![vantablack](../themes/vantablack/preview-unlock.png)
-_Vantablack_
-
- ![white](../themes/white/preview-unlock.png)
-_White_
+La pantalla que te pide la contraseña del disco cuando arranca la computadora, y la de inicio de sesión, también siguen el tema. Cada vez que cambiás de tema, toman su fondo, su texto, su color de acento y su rojo, así que no hay un diseño de desbloqueo aparte para elegir. En las Mac con Apple Silicon, la pantalla de la contraseña del disco mantiene el aspecto predeterminado de Omarchy, sea cual sea el tema.

@@ -35,8 +35,8 @@ Podés ver todos los comandos posibles en [la página de atajos de LazyVim](http
 
 ## Abrir Neovim
 
-Podés abrir Neovim con `Super + Shift + N` (el atajo abre tu editor predeterminado, que de entrada es Neovim), pero en general es más fácil usarlo desde la terminal: andá a la carpeta donde querés trabajar y escribí `n`. La `n` es un alias de `nvim` que, por defecto, abre la carpeta actual. Para abrir un solo archivo, usá `n myfile.txt`.
+`Super + Shift + N` abre tu editor predeterminado, que en las instalaciones nuevas es Plain; elegí Neovim en _Configurar > Predeterminados > Editor_ para que abra Neovim. Pero en general es más fácil usarlo desde la terminal: andá a la carpeta donde querés trabajar y escribí `n`. La `n` es un alias de `nvim` que, por defecto, abre la carpeta actual. Para abrir un solo archivo, usá `n myfile.txt`.
 
 ## Usar Neovim para editar con sudo
 
-Si necesitás editar archivos que solo se pueden cambiar como superusuario, podés usar neovim con todos tus plugins ejecutando `sudoedit /etc/sudoers.d/00-sudo-only-file`.
+Si necesitás editar archivos que solo se pueden cambiar como superusuario, ejecutá `sudoedit /etc/sudoers.d/00-sudo-only-file`. Abre tu editor predeterminado, así que elegí Neovim en _Configurar > Predeterminados > Editor_ si lo querés ahí con todos tus plugins.

@@ -41,7 +41,7 @@ Antes de hacer nada, te avisa claramente que los plugins corren como código arb
 
 Una barra de reemplazo puede mostrar los widgets instalados, pero los widgets de terceros que dependen de un servicio pueden funcionar a medias ahí, porque la barra no tiene permitido pedir el objeto de servicio activo de otro plugin. Volvé a la `omarchy.bar` integrada si un widget así necesita su servicio compañero.
 
-Después clona el repositorio en una carpeta temporal, valida el manifiesto, rechaza la instalación si otro plugin ya usa ese id y lo mueve a `~/.config/omarchy/plugins/<id>/`. Sin `--enable` te pregunta si lo querés activar ya, y podés decir que no e ir a leer el código primero. Nunca ejecuta nada del plugin, nunca corre un hook de instalación y nunca pide sudo: clona archivos, revisa el manifiesto y cambia un bit por IPC.
+Después clona el repositorio en una carpeta temporal, valida el manifiesto, rechaza la instalación si otro plugin ya usa ese id y lo mueve a `~/.config/omarchy/plugins/<id>/`. Sin `--enable` te pregunta si lo querés activar ya, y podés decir que no e ir a leer el código primero. Para indicar dónde va un widget de la barra, dale una ubicación — `--section tray`, `--index 2`, o `--before`/`--after` otro widget —, que lo activa ahí mismo, sin preguntar. Nunca ejecuta nada del plugin, nunca corre un hook de instalación y nunca pide sudo: clona archivos, revisa el manifiesto y cambia un bit por IPC.
 
 Actualizar es un pull de avance rápido de esa misma copia:
 

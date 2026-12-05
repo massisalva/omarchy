@@ -2,7 +2,7 @@
 
 Omarchy se configura sobre todo con los llamados dotfiles que viven en `~/.config`. Esos son tus archivos, para tus cambios. Los archivos que viven en `/usr/share/omarchy` son de Omarchy, y no deberías andar metiéndoles mano. Si necesitás cambiar algo de `/usr/share/omarchy`, lo que conviene es pisar ese valor desde `~/.config`.
 
-Las configuraciones clave se pueden editar directamente desde el menú de Omarchy (`Super + Space`), como _Configurar > Teclado > Atajos de teclado_, _Configurar > Entrada_ y _Configurar > Configuración > [archivo]_. Si lo hacés así, cualquier proceso que tenga que reiniciarse después de editar la configuración se reinicia solo cuando salís del editor (Neovim por defecto — ¡`:wq`, acordate! —, pero lo podés cambiar en _Configurar > Predeterminados > Editor_).
+Las configuraciones clave se pueden editar directamente desde el menú de Omarchy (`Super + Space`), como _Configurar > Teclado > Atajos de teclado_, _Configurar > Entrada_ y _Configurar > Configuración > [archivo]_. Si lo hacés así, cualquier proceso que tenga que reiniciarse después de editar la configuración se reinicia solo cuando cerrás el editor (Plain en las instalaciones nuevas, Neovim en las máquinas instaladas antes de la 4.6; lo podés cambiar en _Configurar > Predeterminados > Editor_).
 
 Esta es una lista de los archivos clave de `~/.config` y de lo que controla cada uno:
 
@@ -32,7 +32,7 @@ Así el comando arranca como parte de la sesión, y se cierra como corresponde c
 
 ### Correr scripts ante eventos del sistema
 
-Omarchy dispara hooks en un puñado de momentos, y podés colgar tus propios scripts de ellos. Viven en `~/.config/omarchy/hooks/<event>.d/`, una carpeta por evento, y cada archivo ejecutable que haya adentro se corre cuando pasa el evento:
+Omarchy dispara hooks en un puñado de momentos, y podés colgar tus propios scripts de ellos. Viven en `~/.config/omarchy/hooks/<event>.d/`, una carpeta por evento, y cada archivo que haya adentro y no termine en `.sample` se corre con bash cuando pasa el evento:
 
 | Evento | Cuándo se ejecuta |
 | ----- | ------------ |
@@ -43,7 +43,7 @@ Omarchy dispara hooks en un puñado de momentos, y podés colgar tus propios scr
 | `font-set` | Después de un cambio de fuente (nombre de la fuente en `$1`) |
 | `battery-low` | Cuando queda poca batería (porcentaje en `$1`) |
 
-El hook `pre-refresh-pacman` es el lugar para repositorios propios o líneas `IgnorePkg`, ya que corre antes de la transacción de paquetes. Los dos hooks de actualización corren con tu usuario después de que Omarchy borra su autorización de sudo en caché, así que un hook que use `sudo` necesita su propia autorización y puede pedirte la contraseña.
+El hook `pre-refresh-pacman` es el lugar para repositorios propios o líneas `IgnorePkg`, ya que corre antes de la transacción de paquetes. Los dos corren con tu usuario. `post-update` corre mientras la autorización de sudo de `omarchy update` sigue vigente, así que un hook que use `sudo` no te vuelve a pedir la contraseña; `pre-refresh-pacman` corre justo después de que `omarchy refresh pacman` usó sudo.
 
 Cada una de esas carpetas ya trae un archivo `.sample` que muestra cómo es un hook: sacale el `.sample` al nombre para ponerlo a trabajar. Para instalar un script que escribiste en otro lado, usá `omarchy hook install post-boot ~/my-hook`, que lo copia y lo hace ejecutable.
 

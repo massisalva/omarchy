@@ -2,7 +2,7 @@
 
 Podés agregar tus propios temas en `~/.config/omarchy/themes`. Copiá uno de los que ya existen como base (buscalos en `/usr/share/omarchy/themes`) y después ajustalo a tu gusto. Mientras tu tema esté dentro de esa carpeta, va a aparecer en el menú para elegir temas.
 
-El archivo principal que tenés que ajustar es `colors.toml`. Ahí se define el conjunto de colores que después se usa para generar la configuración de la terminal (Foot/Alacritty/Ghostty/Kitty), btop, Chromium, Hyprland, Neovim, Helix, VSCode, Obsidian y toda la shell de Omarchy (barra superior, menú, notificaciones, OSD y pantalla de bloqueo).
+El archivo principal que tenés que ajustar es `colors.toml`. Ahí se define el conjunto de colores que después se usa para generar la configuración de la terminal (Foot/Alacritty/Ghostty/Kitty), btop, Chrome y los demás navegadores basados en Chromium, Hyprland, Neovim, Helix, VSCode, Obsidian, las apps Qt, la luz del teclado, el método de entrada, el selector para compartir pantalla, los íconos de las apps, varias herramientas de IA (Claude, Pi, Hermes, T3 Code, Herdr) y toda la shell de Omarchy (barra superior, menú, notificaciones, OSD y pantalla de bloqueo).
 
 También podés usar la app Aether, que viene incluida, para crear un tema nuevo con una interfaz gráfica encantadora para jugar con los colores y buscar fondos. Abrila desde la grilla de apps con `Super + Alt + Space`.
 
@@ -12,7 +12,7 @@ Un tema que escribís vos en `~/.config/omarchy/themes` puede tener lo que quier
 
 Un tema que instalás desde el repositorio de otra persona con `omarchy theme install` conserva todo lo que es color y pierde el puñado de archivos que ejecutarían código en tu máquina: cualquier archivo `.lua`, las configuraciones de la terminal (`alacritty.toml`, `foot.ini`, `ghostty.conf`, `kitty.conf`) y `vscode.json`. El `hyprland.lua` de un tema es Lua que tu compositor ejecuta al iniciar sesión, una configuración de terminal indica el programa que abre tu terminal, y `vscode.json` indica una extensión de VSCode para instalar. Instalar el tema de otra persona tendría que cambiar cómo se ve tu escritorio, nunca qué ejecuta.
 
-Todo lo demás sigue funcionando exactamente como lo escribió el autor del tema: `btop.theme`, `chromium.theme`, `helix.toml`, `icons.theme`, `shell.toml`, los fondos y las vistas previas se conservan. Solo lo que se descartó se regenera a partir de `colors.toml` en tu máquina.
+Todo lo demás sigue funcionando exactamente como lo escribió el autor del tema: `btop.theme`, `chromium.theme`, `helix.toml`, `shell.toml`, los fondos y las vistas previas se conservan. Solo lo que se descartó se regenera a partir de `colors.toml` en tu máquina.
 
 Omarchy distingue unos de otros según si el tema tiene su propio repositorio git adentro, que es lo que deja `omarchy theme install` cuando lo clona. Así que un tema que escribiste vos sigue siendo tuyo, y uno que bajaste de internet queda solo con los colores.
 
@@ -20,13 +20,9 @@ Omarchy distingue unos de otros según si el tema tiene su propio repositorio gi
 
 Si estás haciendo un tema claro, poné `mode = "light"` al principio de tu `colors.toml`. Así va a quedar emparejado automáticamente con el modo claro en todas las apps. (La forma vieja, dejar un archivo vacío llamado `light.mode` en la raíz del tema, también sigue funcionando.)
 
-### Colores de los íconos
+### Pantallas de arranque e inicio de sesión
 
-Si querés que los íconos del administrador de archivos combinen con el color de tu tema, agregá un archivo llamado `icons.theme` con el nombre del conjunto de íconos que querés usar. Por defecto, las opciones son: `Yaru Yaru-blue Yaru-dark Yaru-magenta Yaru-olive Yaru-prussiangreen Yaru-purple Yaru-red Yaru-sage Yaru-wartybrown Yaru-yellow`.
-
-### Imagen de desbloqueo
-
-Los temas que traen las imágenes `unlock.png` y `preview-unlock.png` aparecen en _Apariencia > Desbloqueo_. Tu `unlock.png` conviene que sea un png transparente. Y podés crear la imagen de vista previa con `omarchy plymouth preview`.
+La pantalla que pide la contraseña del disco al arrancar, y la de inicio de sesión, dibujan el logo de Omarchy en el color `accent` de tu tema sobre su `background`, con el campo de la contraseña en su `foreground` y `red` para una contraseña incorrecta. No hace falta incluir nada extra para ellas: Omarchy ya no usa el `unlock.png` ni el `preview-unlock.png` de un tema. En las Mac con Apple Silicon, la pantalla de la contraseña del disco mantiene el aspecto predeterminado de Omarchy, sea cual sea el tema.
 
 ### Darle tema a apps que Omarchy no cubre
 

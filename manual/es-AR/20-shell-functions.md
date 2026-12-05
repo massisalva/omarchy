@@ -16,8 +16,8 @@ Omarchy trae un conjunto de funciones de shell para simplificar tareas comunes y
 
 Distribuciones de desarrollo de varios paneles para tmux, al instante:
 
-- `tdl [ai]`: Crea un Tmux Dev Layout con tu editor, un agente de IA y una terminal. Usá los alias de los agentes, como `tdl c` para opencode o `tdl cx` para Claude Code, o pasale un segundo agente para correr los dos, como `tdl c cx`.
-- `tds`: Crea un Tmux Dev Square con editor, seguimiento de diferencias (con `hunk diff --watch`), terminal y opencode.
+- `tdl [ai]`: Crea un Tmux Dev Layout con tu editor, un agente de IA y una terminal. Usá los alias de los agentes, como `tdl c` para opencode o `tdl cx` para Claude Code, o pasale un segundo agente para correr los dos, como `tdl c cx`. Elegí un editor de terminal como Neovim en _Configurar > Predeterminados > Editor_ para tenerlo en el panel de la izquierda; Plain se abre en su propia ventana.
+- `tds`: Crea un Tmux Dev Square con Neovim, seguimiento de diferencias (con `hunk diff --watch`), terminal y opencode. Antes instalá Hunk desde _Instalar > CLI_ y OpenCode desde _Instalar > IA > CLI_.
 - `tdlm [ai]`: Crea una ventana `tdl` para cada subcarpeta de la carpeta actual.
 - `tsl [count] [command]`: Crea un enjambre de paneles en mosaico, en grilla, todos corriendo el mismo comando (ideal para agentes de IA).
 

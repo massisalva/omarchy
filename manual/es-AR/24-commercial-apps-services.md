@@ -6,7 +6,7 @@ Omarchy se enfoca sobre todo en ofrecer software libre y de código abierto, per
 
 Guardar tus contraseñas en un administrador de contraseñas es una buena costumbre. Y el doble si trabajás en equipo. [1password](https://1password.com/) es una gran solución, que además trae una herramienta de línea de comandos para buscar claves desde scripts.
 
-Abrís 1Password con `Super + Shift + /`. Si todavía no está instalado, ese atajo primero arranca la instalación (también podés usar _Instalar > Servicio > 1Password_ desde el menú de Omarchy). El instalador también configura la extensión de 1Password para Chromium.
+Abrís 1Password con `Super + Shift + /`. Si todavía no está instalado, ese atajo primero arranca la instalación (también podés usar _Instalar > Servicio > 1Password_ desde el menú de Omarchy). El instalador también trae la herramienta de línea de comandos de 1Password y configura la extensión de 1Password para Chrome y Chromium; reiniciá el navegador para que la cargue.
 
 ## Bitwarden
 
@@ -14,17 +14,23 @@ Abrís 1Password con `Super + Shift + /`. Si todavía no está instalado, ese at
 
 ## Spotify
 
-[Spotify](https://spotify.com/) es el servicio de música por streaming más popular del mundo. Y la app para Linux tiene todo lo que esperarías, incluida la reproducción sin conexión.
-
-Abrís Spotify con `Super + Shift + M`. Como con 1Password, si Spotify todavía no está instalado, el atajo primero arranca la instalación (o usá _Instalar > Servicio > Spotify_ desde el menú de Omarchy).
+[Spotify](https://spotify.com/) es el servicio de música por streaming más popular del mundo. Omarchy lo trae como web app, que te da el reproductor completo, las teclas multimedia y Spotify Connect, pero no las descargas para escuchar sin conexión. Lo abrís con `Super + Shift + M`.
 
 ## Slack
 
 [Slack](https://slack.com/) es donde charlan muchos equipos, tanto dentro de la empresa como con colaboradores de afuera. Instalalo con _Instalar > Servicio > Slack_ desde el menú de Omarchy, y se abre apenas está listo.
 
+## Notion
+
+[Notion](https://www.notion.com/) es un espacio de trabajo para notas, documentos y proyectos. Instalá su app de escritorio con _Instalar > Servicio > Notion_ desde el menú de Omarchy.
+
+## WeChat
+
+[WeChat](https://www.wechat.com/) es la app de mensajería con la que funciona casi toda China, para chatear, hacer llamadas y estar en contacto con cualquiera que viva allá. Instalá el cliente oficial de Tencent para Linux con _Instalar > Servicio > WeChat_ desde el menú de Omarchy, y se abre apenas está listo. Solo está disponible en computadoras x86.
+
 ## Dropbox
 
-[Dropbox](https://www.dropbox.com/) es una gran forma de sincronizar archivos entre computadoras y tener a la vez una copia de seguridad en la nube. Para configurarlo, elegí _Instalar > Servicio > Dropbox_ desde el menú de Omarchy. Cuando ya esté corriendo, pasá el cursor por la bandeja en la esquina superior derecha de la barra y hacé clic derecho en el ícono de Dropbox para terminar la configuración.
+[Dropbox](https://www.dropbox.com/) es una gran forma de sincronizar archivos entre computadoras y tener a la vez una copia de seguridad en la nube. Para configurarlo, elegí _Instalar > Servicio > Dropbox_ desde el menú de Omarchy. Agrega un ícono de Dropbox a la barra: hacé clic para iniciar sesión, y después usá ese mismo panel para ver tu espacio y abrir los archivos sincronizados hace poco.
 
 ## Tailscale
 

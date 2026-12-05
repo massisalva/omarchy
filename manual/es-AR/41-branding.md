@@ -1,18 +1,6 @@
 # Marca personal
 
-Omarchy te deja poner el logo de tu empresa o tu marca personal en el desbloqueo al arrancar, el salvapantallas y la pantalla Acerca de.
-
-### Desbloqueo al arrancar
-
-Podés usar `omarchy plymouth preview` para ver cómo quedarían tu logo y tus colores. Recibe un color de fondo, un color de texto, un logo en png y una ruta para la imagen de vista previa:
-
-```
-omarchy plymouth preview '#1d2021' '#ebdbb2' logo.png preview.png
-```
-
-Después aplicá la configuración con `omarchy plymouth set '#1d2021' '#ebdbb2' logo.png`, que además le pone los mismos colores y el mismo logo a la pantalla de inicio de sesión de SDDM. Si querés volver atrás, usá `omarchy plymouth reset`.
-
- ![branding-plymouth-shopify](images/branding-plymouth-shopify.webp)
+Omarchy te deja poner el logo de tu empresa o tu marca personal en el salvapantallas y en la pantalla Acerca de.
 
 ### Salvapantallas
 
@@ -30,7 +18,7 @@ Ese menú tiene tres opciones:
 
 Las mismas tres opciones están en _Apariencia > Marca > Acerca de_ para la pantalla _Acerca de_ que abrís desde el menú de Omarchy, y funcionan igual: el archivo es `~/.config/omarchy/branding/about.txt`, y la ventana Acerca de aparece después de cada cambio. El arte de Acerca de se convierte a un tamaño más chico que el del salvapantallas, porque tiene que entrar en una ventana en vez de llenar toda la pantalla.
 
-Mientras la ventana está abierta, un destello verde le pasa por encima al arte cada pocos segundos y después lo deja quieto otra vez. Tu propio arte también lo tiene, siempre que cada carácter ocupe una columna de ancho, como todo lo que genera _Desde una imagen_. El arte hecho con emojis o caracteres de doble ancho queda quieto, y lo mismo pasa con la pantalla si usás tu propia configuración de fastfetch: en esos casos, un logo quieto es la animación haciéndose a un lado en vez de romperse, porque pasarles un destello por encima dejaría el resto de la línea fuera de lugar.
+Mientras la ventana está abierta, una franja de luz blanca brillante le pasa en diagonal por encima al arte cada pocos segundos y después lo deja quieto otra vez. Tu propio arte también la tiene, siempre que cada carácter ocupe una columna de ancho — todo lo que genera _Desde una imagen_ cumple con eso. El arte hecho con emojis o caracteres de doble ancho queda quieto, y lo mismo pasa con la pantalla si usás tu propia configuración de fastfetch: en esos casos, un logo quieto es la animación haciéndose a un lado en vez de romperse, porque pasarles un destello por encima dejaría el resto de la línea fuera de lugar.
 
  ![branding-about](images/branding-about.webp)
 
