@@ -6,7 +6,7 @@ Primero probá [restaurar tu sistema](47-system-snapshots.md) a como estaba ante
 
 ### ¿Por qué algunas apps se ven tan grandes en mi pantalla?
 
-Omarchy da por sentado que tenés una pantalla de alta resolución 2x, así que pone `GDK_SCALE` en 2 hasta que elijas una escala en el panel de monitores. Si tu pantalla es 1x y las apps GTK o X11 se ven gigantes, elegí 1x para esa pantalla en el panel de monitores, o agregá `hl.env("GDK_SCALE", "1")` a `~/.config/hypr/monitors.lua` (y después reiniciá cualquier app que se vea gigante). Mirá [el capítulo sobre monitores](33-monitors.md).
+Omarchy da por sentado que tenés una pantalla de alta resolución 2x para las apps GTK y X11, así que pone `GDK_SCALE` en 2 hasta que elijas una escala en el panel de pantalla (`Super + Ctrl + D`). Si tu pantalla es 1x y las apps GTK o X11 se ven gigantes, elegí 1x para esa pantalla en el panel de pantalla, o agregá `hl.env("GDK_SCALE", "1")` a `~/.config/hypr/monitors.lua` (y después reiniciá cualquier app que se vea gigante). Mirá [el capítulo sobre monitores](33-monitors.md).
 
 En Spotify, podés usar `Ctrl + Minus` para achicar la interfaz (y `Ctrl + Plus` para agrandarla).
 

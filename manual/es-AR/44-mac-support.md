@@ -36,7 +36,7 @@ Se instala desde macOS. Instalá el Omarchy Installer con [Homebrew](https://bre
 brew install omacom/mac/omarchy
 ```
 
-O bajá el Omarchy Installer más nuevo desde su [página de versiones](https://github.com/omacom/omarchy-mac-installer/releases) y abrilo.
+O bajá el Omarchy Installer desde [omarchy.org](https://omarchy.org/#install) y abrilo.
 
 El instalador revisa tu Mac, te muestra el plan y le hace lugar a Omarchy achicando la partición de macOS. macOS queda en el disco y no hace falta ningún pendrive. Cuando termina la primera etapa, te guía para terminar la configuración en la Recuperación de macOS: apagá la Mac, mantené apretado el botón de encendido hasta que aparezca "Cargando opciones de arranque", elegí Omarchy y seguí los pasos.
 
@@ -58,6 +58,7 @@ Omarchy Mac ahora es parte de Omarchy para Apple Silicon, y todas las Mac que lo
 ### Para tener en cuenta
 
 - En las MacBook con M1 y M2, se despiertan de la suspensión abriendo la tapa o apretando el botón de encendido.
+- Omarchy para Apple Silicon tiene un canal stable como cualquier otra máquina con Omarchy. Se cambia en _Actualizar > Canal_ en el menú de Omarchy.
 - Preguntas o problemas: consultá en nuestro [Discord](https://discord.gg/tXFUdasqhY).
 
 El [README del instalador](https://github.com/omacom/omarchy-mac-installer#readme) explica los canales de versiones, cómo actualizar el instalador y cómo sacar Omarchy.

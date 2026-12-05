@@ -2,7 +2,7 @@
 
 Sacamos instantáneas automáticamente en cada actualización de Omarchy, pero si querés crear las tuyas, podés usar `omarchy-snapshot create`.
 
-Cómo arrancás desde una instantánea y cómo la restaurás depende del gestor de arranque con el que arranca tu máquina. Las instalaciones UEFI nuevas usan systemd-boot; las instalaciones viejas y las máquinas con BIOS usan Limine. `omarchy-boot-backend` te dice cuál tenés.
+Cómo arrancás desde una instantánea y cómo la restaurás depende del gestor de arranque con el que arranca tu máquina. Las instalaciones UEFI nuevas usan systemd-boot; las instalaciones viejas, las máquinas con BIOS y las Mac con Intel usan Limine. `omarchy-boot-backend` te dice cuál tenés. Una instalación vieja pasa a systemd-boot cuando ejecutás _Configurar > Seguridad > Arranque seguro_ (mirá [Secure Boot](48-security.md#secure-boot)). Ese cambio no se puede deshacer y borra las instantáneas sacadas antes, así que antes asegurate de no necesitar ninguna.
 
 ## Con systemd-boot
 

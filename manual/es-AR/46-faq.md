@@ -2,19 +2,7 @@
 
 ### ¿Cómo cambio entre distribuciones de teclado?
 
-Editá tu archivo `~/.config/hypr/input.lua` y agregá esto para cambiar entre distribuciones con `Left Alt + Right Alt`:
-
-```
-hl.config({
-  input = {
-    -- Use multiple keyboard layouts and switch between them with Left Alt + Right Alt
-    kb_layout = "us,fr",
-    kb_options = "omarchy:shift_caps_compose,grp:alts_toggle",
-  },
-})
-```
-
-En cuanto tengas varias distribuciones configuradas, la barra muestra sola la distribución de teclado actual (y también podés hacer clic ahí para cambiarla).
+Elegí las distribuciones que quieras en _Configurar > Teclado > Teclados_ en el menú de Omarchy, y después apretá `Super + I` para pasar de una a otra y `Super + Shift + I` para volver. Cuando tenés más de una, la barra muestra la distribución actual, y también podés hacer clic ahí para cambiarla. Mirá [Teclado, mouse y touchpad](34-keyboard-mouse-trackpad.md) para más detalles.
 
 ### ¿Cómo paso el reloj a formato de 12 horas?
 

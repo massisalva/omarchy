@@ -2,7 +2,7 @@
 
 Podés agregar tus propios temas en `~/.config/omarchy/themes`. Copiá uno de los que ya existen como base (buscalos en `/usr/share/omarchy/themes`) y después ajustalo a tu gusto. Mientras tu tema esté dentro de esa carpeta, va a aparecer en el menú para elegir temas.
 
-El archivo principal que tenés que ajustar es `colors.toml`. Ahí se define el conjunto de colores que después se usa para generar la configuración de la terminal (Foot/Alacritty/Ghostty/Kitty), btop, Chromium, Hyprland, Neovim, Helix, VSCode, Obsidian, las apps Qt, la luz del teclado, el método de entrada, el selector para compartir pantalla, los íconos de las apps, varias herramientas de IA (Claude, Pi, Hermes, T3 Code, Herdr) y toda la shell de Omarchy (barra superior, menú, notificaciones, OSD y pantalla de bloqueo).
+El archivo principal que tenés que ajustar es `colors.toml`. Ahí se define el conjunto de colores que después se usa para generar la configuración de la terminal (Foot/Alacritty/Ghostty/Kitty), btop, Chrome y los demás navegadores basados en Chromium, Hyprland, Neovim, Helix, VSCode, Obsidian, las apps Qt, la luz del teclado, el método de entrada, el selector para compartir pantalla, los íconos de las apps, varias herramientas de IA (Claude, Pi, Hermes, T3 Code, Herdr) y toda la shell de Omarchy (barra superior, menú, notificaciones, OSD y pantalla de bloqueo).
 
 También podés usar la app Aether, que viene incluida, para crear un tema nuevo con una interfaz gráfica encantadora para jugar con los colores y buscar fondos. Abrila desde la grilla de apps con `Super + Alt + Space`.
 

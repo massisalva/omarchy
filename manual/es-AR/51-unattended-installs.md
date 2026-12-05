@@ -2,7 +2,7 @@
 
 La ISO de Omarchy se puede instalar sola, sin nadie frente al teclado. Si el instalador encuentra una segunda unidad con la etiqueta `cidata` que tiene sus archivos de configuración, los copia, se saltea por completo el asistente de configuración y reinicia solo en el sistema terminado. Sin una compilación especial de la ISO, sin una entrada extra en el menú de arranque: si no hay una unidad así conectada, no cambia nada y te aparece el asistente de siempre.
 
-Eso hace que Omarchy sea genial como imagen base para entornos de desarrollo descartables: creá una máquina virtual en Proxmox o con Packer, arrancala, andá a hacer otra cosa y después entrá por SSH. `cidata` es la etiqueta `NoCloud` de cloud-init, así que todas las herramientas de virtualización comunes ya saben cómo conectar una unidad así.
+Eso hace que Omarchy sea genial como imagen base para entornos de desarrollo descartables: creá una máquina virtual en Proxmox o con Packer, arrancala, escribí la contraseña del disco cuando se reinicie y entrá por SSH. `cidata` es la etiqueta `NoCloud` de cloud-init, así que todas las herramientas de virtualización comunes ya saben cómo conectar una unidad así.
 
 ## Los archivos de configuración
 
@@ -11,8 +11,7 @@ Los archivos son exactamente los que escribe el propio asistente del instalador,
 | Archivo | Requerido | Propósito |
 |------|----------|---------|
 | `user_configuration.json` | Sí | Disco, nombre del equipo, zona horaria, teclado |
-| `user_credentials.json` | Sí | Nombre de usuario y hash de la contraseña, y la frase de contraseña de LUKS para una instalación cifrada |
-| `user_encrypt_installation.txt` | No | `true` cuando la configuración tiene un bloque `disk_encryption` |
+| `user_credentials.json` | Sí | Nombre de usuario y hash de la contraseña, y la frase de contraseña de LUKS |
 | `authorized_keys` | No | Claves públicas SSH, una por línea |
 | `tailscale_authkey` | No | Clave de autenticación de Tailscale para sumarse a tu tailnet en el primer arranque |
 
@@ -58,4 +57,6 @@ El orden de arranque pone el disco primero a propósito: en el primer arranque, 
 
 ## Dos advertencias
 
-Las instalaciones desatendidas cifradas no son del todo desatendidas: alguien igual tiene que escribir la frase de contraseña de LUKS en el primer arranque. Y esa frase va en el nivel superior de `user_credentials.json` como `encryption_password` — archinstall la lee de ahí, no del bloque `disk_encryption` de `user_configuration.json` —, así que tratá una unidad cidata hecha a partir de una instalación cifrada como el secreto que es.
+Todas las instalaciones son cifradas, así que las instalaciones desatendidas no son del todo desatendidas: alguien igual tiene que escribir la frase de contraseña de LUKS en cada arranque. Una máquina que tiene que arrancar sin nadie delante puede activar el [inicio sin contraseña](48-security.md#passwordless-login) después de su primer arranque. Con `defer-provisioning`, el primer arranque se desbloquea solo para la configuración, y la contraseña que se elige ahí abre el disco de ahí en adelante.
+
+La frase de contraseña va en el nivel superior de `user_credentials.json` como `encryption_password` — archinstall la lee de ahí, no del bloque `disk_encryption` de `user_configuration.json` —, así que tratá la unidad cidata como el secreto que es. Sin la frase de contraseña, salvo que la configuración se postergue, la instalación se frena antes de tocar un disco.
