@@ -1,6 +1,8 @@
 # Atajos de teclado
 
-Podés ver todos los atajos principales con `Super + K` (los de Tmux con `Super + Alt + K` y los de Herdr con `Super + Ctrl + K`).
+Esta es la referencia de todos los atajos que configura Omarchy. No hace falta aprenderla de memoria: `Super + K` muestra en pantalla todos los atajos principales (`Super + Alt + K` los de Tmux y `Super + Ctrl + K` los de Herdr). Si recién empezás, leé primero [ventanas y espacios de trabajo](08-navigation.md).
+
+Super es la tecla Windows en un teclado de PC y Command en uno de Mac.
 
 ## Cómo están organizados los atajos
 
@@ -28,44 +30,88 @@ Para agregar un atajo:
 
 Algunos atajos rompen estas reglas porque son cómodos. `Shift` con una flecha o con `Tab` mueve o invierte en vez de abrir una app, y `Print`, las teclas multimedia, `Alt + Tab` y `Ctrl + Alt + Del` funcionan como en todos lados. Son excepciones, no ejemplos para copiar.
 
-Si alguno de los predeterminados no te sirve (por ejemplo, si querés `Super + Shift + S` para capturas como en Windows), cambialo en `~/.config/hypr/bindings.lua`.
+Si alguno de los predeterminados no te sirve (por ejemplo, si querés `Super + Shift + S` para capturas como en Windows), cambialo en _Configurar > Teclado > Atajos de teclado_ en el menú de Omarchy.
 
 ## Navegación
 
-| Atajo                  | Función              |
-| ----------------------- | --------------------- |
-| `Super + Space`           | Menú de Omarchy (apps y todo lo demás)    |
+Mirá [ventanas y espacios de trabajo](08-navigation.md) para un recorrido por estos atajos.
+
+### Menús y ayuda
+
+| Atajo | Función |
+| --- | --- |
+| `Super + Space` | Menú de Omarchy (apps y todo lo demás) |
 | `Super + Alt + Space` | Grilla de apps |
-| `Super + Escape` | Menú del sistema (suspender, reiniciar, etc.)  |
+| `Super + Escape` | Menú del sistema (suspender, reiniciar, etc.) |
 | `Super + Ctrl + L` | Bloquear la computadora |
-| `Super + W` o `Super + Q` | Cerrar ventana             |
-| `Ctrl + Alt + Del` | Cerrar todas las ventanas |
 | `Super + K` | Mostrar todos los atajos |
 | `Super + Alt + K` | Mostrar los atajos de tmux |
 | `Super + Ctrl + K` | Mostrar los atajos de herdr |
+| `Super + I` | Cambiar el idioma de entrada (con más de una distribución o método de entrada) |
+| `Super + Shift + I` | Volver al idioma de entrada anterior |
+
+### Ventanas y foco
+
+| Atajo | Función |
+| --- | --- |
+| `Super + W` o `Super + Q` | Cerrar ventana |
+| `Ctrl + Alt + Del` | Cerrar todas las ventanas |
 | `Super + M` | Minimizar la ventana al dock |
-| `Super + T`               | Pasar la ventana de mosaico a flotante y viceversa             |
+| `Super + T` | Pasar la ventana de mosaico a flotante y viceversa |
 | `Super + J` | Cambiar la orientación de la ventana (horizontal/vertical) |
-| `Super + O`               | Despegar la ventana: flotante y fija en todos los espacios |
-| `Super + L`               | Alternar entre las distribuciones dwindle, flotante y desplazamiento |
-| `Super + Alt + L`         | Alternar las distribuciones en sentido inverso |
-| `Super + F`                 | Pantalla completa              |
-| `Super + Alt + F`                 | Todo el ancho              |
-| `Super + Ctrl + F`                 | Pantalla completa dentro de la ventana              |
-| `Super + 1…9/0`         | Ir a un espacio de trabajo del monitor con foco (0 es el 10) |
+| `Super + O` | Despegar la ventana: flotante y fija en todos los espacios |
+| `Super + F` | Pantalla completa |
+| `Super + Alt + F` | Todo el ancho |
+| `Super + Ctrl + F` | Pantalla completa dentro de la ventana |
+| `Super + Arrow` | Pasar el foco a la ventana en la dirección de la flecha, cruzando al monitor de ese lado en el borde de la pantalla |
+| `Super + Shift + Arrow` | Intercambiar la ventana con otra en la dirección de la flecha, incluso una del monitor de ese lado |
+| `Super + Left Mouse` | Arrastrar la ventana |
+| `Super + Right Mouse` | Cambiar el tamaño de la ventana |
+| `Alt + Tab` | Recorrer hacia adelante las ventanas del espacio de trabajo activo |
+| `Alt + Shift + Tab` | Recorrer hacia atrás las ventanas del espacio de trabajo activo |
+
+### Distribuciones
+
+| Atajo | Función |
+| --- | --- |
+| `Super + L` | Alternar entre las distribuciones dwindle, flotante y desplazamiento |
+| `Super + Alt + L` | Alternar las distribuciones en sentido inverso |
+
+### Espacios de trabajo
+
+| Atajo | Función |
+| --- | --- |
+| `Super + 1…9/0` | Ir a un espacio de trabajo del monitor con foco (0 es el 10) |
 | `Super + Tab` | Ir al siguiente espacio de trabajo del monitor con foco |
 | `Super + Shift + Tab` | Ir al espacio de trabajo anterior del monitor con foco |
 | `Super + Ctrl + Tab` | Volver al último espacio de trabajo usado en el monitor con foco |
 | `Super + Shift + 1…9/0` | Mandar la ventana a un espacio de trabajo del monitor con foco |
 | `Super + Shift + Alt + 1…9/0` | Mandar la ventana a un espacio de trabajo del monitor con foco sin seguirla |
+| `Super + Scroll Wheel` | Recorrer los espacios de trabajo del monitor con foco |
 | `Super + S` | Mostrar/ocultar el scratchpad completo |
 | `Super + Alt + S` | Mandar la ventana al scratchpad completo |
 | `Super + la tecla de arriba de Tab` (acento grave en los teclados de EE. UU.) | Mostrar/ocultar la consola Quake |
 | `Super + Shift + la tecla de arriba de Tab` (acento grave en los teclados de EE. UU.) | Mandar la ventana a la consola Quake |
+
+En un touchpad, deslizar con tres y cuatro dedos cambia de espacio de trabajo, mueve ventanas y abre el menú y la consola Quake; los gestos están en [teclado, mouse y touchpad](35-keyboard-mouse-trackpad.md).
+
+### Monitores y zoom
+
+| Atajo | Función |
+| --- | --- |
 | `Super + Shift + Ctrl + Arrows` | Mandar la ventana al monitor en esa dirección |
 | `Super + Shift + Alt + Arrows` | Mandar el espacio de trabajo al monitor en esa dirección |
-| `Super + Arrow`  | Pasar el foco a la ventana en la dirección de la flecha, cruzando al monitor de ese lado en el borde de la pantalla |
-| `Super + Shift + Arrow`  | Intercambiar la ventana con otra en la dirección de la flecha, incluso una del monitor de ese lado |
+| `Ctrl + Alt + Tab`| Pasar el foco al siguiente monitor |
+| `Ctrl + Alt + Shift + Tab`| Pasar el foco al monitor anterior |
+| `Super + /` | Avanzar por las opciones de escala del monitor |
+| `Super + Alt + /` | Retroceder por las opciones de escala del monitor |
+| `Super + Ctrl + Z` | Hacer zoom en la pantalla (repetir para acercar más) |
+| `Super + Ctrl + Alt + Z` | Sacar todo el zoom de la pantalla |
+
+### Cambiar el tamaño de las ventanas
+
+| Atajo | Función |
+| --- | --- |
 | `Super + Minus` | Agrandar la ventana hacia la izquierda |
 | `Super + Equal` | Achicar la ventana hacia la izquierda |
 | `Super + Shift + Minus` | Achicar la ventana hacia arriba |
@@ -74,31 +120,21 @@ Si alguno de los predeterminados no te sirve (por ejemplo, si querés `Super + S
 | `Super + Ctrl + Minus/Equal` | El mismo cambio de tamaño, en pasos más grandes |
 | `Super + Alt + Home` | Guardar el ancho de la ventana |
 | `Super + Home` | Recuperar el ancho guardado |
-| `Super + Left Mouse` | Arrastrar la ventana |
-| `Super + Right Mouse` | Cambiar el tamaño de la ventana |
-| `Super + Scroll Wheel` | Recorrer los espacios de trabajo del monitor con foco |
-| `Super + G`               | Agrupar/desagrupar ventanas      |
-| `Super + Alt + G`               | Sacar la ventana del grupo      |
-| `Super + Alt + Tab`               | Pasar a la siguiente ventana del grupo      |
-| `Super + Alt + Shift + Tab`               | Pasar a la ventana anterior del grupo      |
-| `Super + Alt + Scroll Wheel` | Recorrer las ventanas del grupo |
-| `Super + Alt + 1/2/3/4/5`               | Ir a una ventana específica del grupo      |
-| `Super + Alt + Arrow`  | Meter la ventana en el grupo en la dirección de la flecha, incluso uno del monitor de ese lado |
-| `Super + Ctrl + Left/Right`  | Moverse entre las ventanas de un grupo en mosaico |
-| `Super + Ctrl + Z` | Hacer zoom en la pantalla (repetir para acercar más) |
-| `Super + Ctrl + Alt + Z` | Sacar todo el zoom de la pantalla |
-| `Super + /` | Avanzar por las opciones de escala del monitor |
-| `Super + Alt + /` | Retroceder por las opciones de escala del monitor |
-| `Alt + Tab` | Recorrer hacia adelante las ventanas del espacio de trabajo activo |
-| `Alt + Shift + Tab` | Recorrer hacia atrás las ventanas del espacio de trabajo activo |
-| `Ctrl + Alt + Tab`| Pasar el foco al siguiente monitor |
-| `Ctrl + Alt + Shift + Tab`| Pasar el foco al monitor anterior |
-| `Super + I` | Cambiar el idioma de entrada (con más de una distribución o método de entrada) |
-| `Super + Shift + I` | Volver al idioma de entrada anterior |
-
-En un touchpad, deslizar con tres y cuatro dedos cambia de espacio de trabajo, mueve ventanas y abre el menú y la consola Quake; los gestos están en [teclado, mouse y trackpad](34-keyboard-mouse-trackpad.md).
 
 Para cambiar el tamaño se usan las dos teclas a la derecha del 0, tengan impreso lo que tengan: `-` y `=` en los teclados de EE. UU., `+` y `´` en los daneses y suecos, `+` y `\` en los noruegos, `ß` y `´` en los alemanes, `'` y `¡` en los españoles, y `-` y `^` en los japoneses (JIS). `Super + K` las muestra como las tiene impresas tu teclado. En JIS, `Super + ^` es `Super + Equal`, mientras que `Super + Shift + -` (que escribe `=`) es `Super + Shift + Minus`. La escala del monitor y el administrador de contraseñas usan `/`; en las distribuciones que escriben `/` solo con Shift, como casi todas las europeas, usan en cambio la tecla a la izquierda del Shift derecho (`-` en la danesa y la alemana).
+
+### Grupos de ventanas
+
+| Atajo | Función |
+| --- | --- |
+| `Super + G` | Agrupar/desagrupar ventanas |
+| `Super + Alt + G` | Sacar la ventana del grupo |
+| `Super + Alt + Tab` | Pasar a la siguiente ventana del grupo |
+| `Super + Alt + Shift + Tab` | Pasar a la ventana anterior del grupo |
+| `Super + Alt + Scroll Wheel` | Recorrer las ventanas del grupo |
+| `Super + Alt + 1/2/3/4/5` | Ir a una ventana específica del grupo |
+| `Super + Alt + Arrow` | Meter la ventana en el grupo en la dirección de la flecha, incluso uno del monitor de ese lado |
+| `Super + Ctrl + Left/Right` | Moverse entre las ventanas de un grupo en mosaico |
 
 ## Controles del sistema
 
@@ -114,7 +150,7 @@ Para cambiar el tamaño se usan las dos teclas a la derecha del 0, tengan impres
 | `Super + Ctrl + Alt + E`           | Panel de reloj mundial    |
 | `Super + Ctrl + 1-9`           | Abrir/cerrar un panel de la barra según su posición    |
 | `Super + Ctrl + S` | Menú para compartir (con LocalSend) |
-| `Super + Ctrl + C` | Controles de captura (captura de pantalla/grabación/selector) |
+| `Super + Ctrl + C` | Menú de captura (captura de pantalla, grabación, selector de color) |
 | `Super + Ctrl + O` | Menú de alternar |
 | `Super + Ctrl + H` | Menú de hardware |
 | `Super + Ctrl + E` | Selector de emojis |
@@ -175,7 +211,7 @@ Para cambiar el tamaño se usan las dos teclas a la derecha del 0, tengan impres
 | `Super + Shift + Alt + X`           | X (publicación nueva) |
 | `Super + Shift + Y`           | YouTube |
 
-Cambiá o agregá atajos en `~/.config/hypr/bindings.lua`.
+Cambiá o agregá atajos en _Configurar > Teclado > Atajos de teclado_.
 
 En la edición China, los atajos de los servicios que no funcionan en China continental abren sus reemplazos locales: `Super + Shift + A` abre DeepSeek, `Super + Shift + Alt + A` Qwen, `Super + Shift + Y` Bilibili, `Super + Shift + S` Amap y `Super + Shift + X` Weibo. Ahí quedan sin asignar los atajos de Spotify, Signal, HEY, WhatsApp, Google Messages y Google Photos.
 
@@ -189,7 +225,7 @@ En la edición China, los atajos de los servicios que no funcionan en China cont
 | `Super + V`           | Pegar    |
 | `Super + Ctrl + V`           | Administrador del portapapeles    |
 
-En Linux, normalmente necesitás `Ctrl + Shift + C/V` para copiar y pegar en la terminal y `Ctrl + C/V` en todos lados. Estos atajos de portapapeles unificados de Omarchy funcionan en todas partes.
+Funcionan en todos lados, terminal incluida. Mirá [portapapeles](11-unified-clipboard-history.md).
 
 ## Captura
 
@@ -209,7 +245,7 @@ En Linux, normalmente necesitás `Ctrl + Shift + C/V` para copiar y pegar en la 
 | `Alt + Space` | Empezar/terminar el dictado (requiere _Configurar > Predeterminados > Dictado_) |
 | `Right Alt` | Mantener apretado para dictar (requiere _Configurar > Predeterminados > Dictado_) |
 
-Para las grabaciones de pantalla, el atajo primero te pregunta qué audio querés y después empieza a grabar. Apretalo otra vez para terminar. Mirá [capturas y grabación](12-screenshots-recording.md) para los detalles.
+Para las grabaciones de pantalla, el atajo primero te pregunta qué audio querés y después empieza a grabar. Apretalo otra vez para terminar. Mirá [capturas de pantalla y grabación](14-screenshots-recording.md) para los detalles.
 
 Todas las opciones de captura también están en _Acciones > Capturar_ en el menú de Omarchy (`Super + Space`).
 
@@ -233,7 +269,7 @@ Todas las opciones de captura también están en _Acciones > Capturar_ en el men
 | `Super + Backspace` | Activar/desactivar la transparencia de una ventana |
 | `Super + Ctrl + Backspace` | Activar/desactivar el formato cuadrado con una sola ventana |
 
-Los fondos extra van en `~/.config/omarchy/backgrounds/<theme name>`. También podés agregarlos desde _Instalar > Estilo > Fondo_ en el menú de Omarchy.
+Agregá tus propias imágenes de fondo con _Instalar > Estilo > Fondo_ en el menú de Omarchy.
 
 Todas las opciones de estilo también están en _Apariencia_ en el menú de Omarchy (`Super + Space`).
 
@@ -245,7 +281,6 @@ Todas las opciones de estilo también están en _Apariencia_ en el menú de Omar
 | `Super + Ctrl + Delete` | Prender/apagar la pantalla de la notebook |
 | `Super + Ctrl + Alt + Delete` | Activar/desactivar el espejo de la pantalla de la notebook |
 | `Super + Shift + Space` | Mostrar/ocultar la barra superior  |
-| `Shift + Mute` | Pasar a la siguiente salida de audio |
 | `Shift + Play` | Pasar a la siguiente fuente multimedia |
 | `Super + Shift + Backspace` | Activar/desactivar los espacios entre ventanas |
 | `Super + Ctrl + Alt + F` | Escritorio a pantalla completa (barra superior + espacios entre ventanas) |
@@ -268,7 +303,7 @@ Todas las opciones de estilo también están en _Apariencia_ en el menú de Omar
 
 ## Tmux
 
-La tecla prefijo es `Ctrl + Space` (`Ctrl + B` también funciona). Podés cambiar estos atajos en `~/.config/tmux/tmux.conf`.
+La mayoría de los atajos de Tmux empiezan con la tecla prefijo: la apretás, la soltás y después apretás la tecla siguiente. El prefijo es `Ctrl + Space` (`Ctrl + B` también funciona). Podés cambiar estos atajos en `~/.config/tmux/tmux.conf`. Mirá [terminal](25-terminal.md#tmux) para saber qué es Tmux.
 
 ### Paneles
 
@@ -278,8 +313,8 @@ La tecla prefijo es `Ctrl + Space` (`Ctrl + B` también funciona). Podés cambia
 | `Prefix + h` | Dividir el panel abajo (horizontal) |
 | `Prefix + x` | Cerrar el panel |
 | `Prefix + z` | Hacer zoom en el panel (pantalla completa) |
-| `Alt + Enter` | Dividir el panel abajo (sin prefijo) |
-| `Alt + Shift + Enter` | Dividir el panel al costado (sin prefijo) |
+| `Alt + Return` | Dividir el panel abajo (sin prefijo) |
+| `Alt + Shift + Return` | Dividir el panel al costado (sin prefijo) |
 | `Alt + Escape` | Cerrar el panel (sin prefijo) |
 | `Ctrl + Alt + Arrows` | Moverse entre paneles |
 | `Ctrl + Alt + Shift + Arrows` | Cambiar el tamaño de los paneles |
@@ -326,7 +361,7 @@ La tecla prefijo es `Ctrl + Space` (`Ctrl + B` también funciona). Podés cambia
 
 ### Funciones de distribución de Tmux
 
-Estas funciones se tienen que ejecutar dentro de una sesión de Tmux.
+Estas funciones se tienen que ejecutar dentro de una sesión de Tmux. Mirá [funciones de distribución de Tmux](25-terminal.md#tmux-layout-functions) para ver cómo queda cada una.
 
 | Comando | Función |
 | ------- | -------- |
@@ -337,7 +372,7 @@ Estas funciones se tienen que ejecutar dentro de una sesión de Tmux.
 
 ## Terminal Ghostty
 
-La terminal Ghostty se instala desde _Instalar > Terminal_ en el menú de Omarchy.
+Ghostty es una de las [terminales](25-terminal.md) que podés instalar desde _Instalar > Terminal_ en el menú de Omarchy.
 
 | Atajo                  | Función              |
 | ----------------------- | --------------------- |
@@ -392,7 +427,7 @@ La terminal Ghostty se instala desde _Instalar > Terminal_ en el menú de Omarch
 
 ## Emojis rápidos
 
-Podés usar `Super + Ctrl + E` para abrir un selector completo de emojis que escribe lo que elegiste directo en la app donde estás, o usar estos accesos rápidos. La pista es la palabra en inglés que explica la letra.
+Podés usar `Super + Ctrl + E` para abrir un selector completo de emojis que escribe lo que elegiste directo en la app donde estás, o usar estos accesos rápidos. Apretá `Shift + CapsLock`, soltá y después escribí las dos teclas que siguen. La pista es la palabra en inglés que explica la letra.
 
 | Atajo       | EM | Pista       |
 | ------------ | -- | ---------- |
