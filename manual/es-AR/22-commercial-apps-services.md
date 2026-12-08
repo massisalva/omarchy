@@ -1,10 +1,10 @@
 # Apps y servicios comerciales
 
-Omarchy se enfoca sobre todo en ofrecer software libre y de código abierto, pero no es fanático al respecto. A veces la mejor solución es una opción comercial, y está perfecto. Estas son algunas de las opciones que te dejamos instalar fácil.
+Omarchy se enfoca sobre todo en ofrecer software libre y de código abierto, pero no es fanático al respecto. A veces la mejor solución es una opción comercial, y está perfecto. Estas son algunas de las opciones que Omarchy te deja instalar fácil. Casi todas están en _Instalar > Servicio_ en el menú de Omarchy (`Super + Space`).
 
 ## 1Password
 
-Guardar tus contraseñas en un administrador de contraseñas es una buena costumbre. Y el doble si trabajás en equipo. [1password](https://1password.com/) es una gran solución, que además trae una herramienta de línea de comandos para buscar claves desde scripts.
+Guardar tus contraseñas en un administrador de contraseñas es una buena costumbre. Y el doble si trabajás en equipo. [1Password](https://1password.com/) es una gran solución, que además trae una herramienta de línea de comandos para buscar claves desde scripts.
 
 Abrís 1Password con `Super + Shift + /`. Si todavía no está instalado, ese atajo primero arranca la instalación (también podés usar _Instalar > Servicio > 1Password_ desde el menú de Omarchy). El instalador también trae la herramienta de línea de comandos de 1Password y configura la extensión de 1Password para Chrome y Chromium; reiniciá el navegador para que la cargue.
 
@@ -14,7 +14,7 @@ Abrís 1Password con `Super + Shift + /`. Si todavía no está instalado, ese at
 
 ## Spotify
 
-[Spotify](https://spotify.com/) es el servicio de música por streaming más popular del mundo. Omarchy lo trae como web app, que te da el reproductor completo, las teclas multimedia y Spotify Connect, pero no las descargas para escuchar sin conexión. Lo abrís con `Super + Shift + M`.
+[Spotify](https://spotify.com/) es el servicio de música por streaming más popular del mundo. Omarchy lo trae como [web app](19-web-apps.md), que te da el reproductor completo, las teclas multimedia y Spotify Connect, pero no las descargas para escuchar sin conexión. Lo abrís con `Super + Shift + M`.
 
 ## Slack
 
@@ -30,13 +30,13 @@ Abrís 1Password con `Super + Shift + /`. Si todavía no está instalado, ese at
 
 ## Dropbox
 
-[Dropbox](https://www.dropbox.com/) es una gran forma de sincronizar archivos entre computadoras y tener a la vez una copia de seguridad en la nube. Para configurarlo, elegí _Instalar > Servicio > Dropbox_ desde el menú de Omarchy. Agrega un ícono de Dropbox a la barra: hacé clic para iniciar sesión, y después usá ese mismo panel para ver tu espacio y abrir los archivos sincronizados hace poco.
+[Dropbox](https://www.dropbox.com/) es una gran forma de sincronizar archivos entre computadoras y tener a la vez una copia de seguridad en la nube. Para configurarlo, elegí _Instalar > Servicio > Dropbox_ desde el menú de Omarchy. Agrega un ícono de Dropbox a la barra superior: hacé clic para iniciar sesión, y después usá ese mismo panel para ver tu espacio y abrir los archivos sincronizados hace poco.
 
 ## Tailscale
 
-[Tailscale](https://tailscale.com/) es una VPN en malla que hace súper simple acceder de forma segura a todas tus computadoras y servidores por internet. Para configurarlo, elegí _Instalar > Servicio > Tailscale_ desde el menú de Omarchy.
+[Tailscale](https://tailscale.com/) es una VPN en malla: junta todas tus computadoras y servidores en una sola red privada, tu tailnet, para que se puedan conectar entre sí de forma segura por internet. Para configurarlo, elegí _Instalar > Servicio > Tailscale_ desde el menú de Omarchy.
 
-Trae un panel en la barra, una web app para la consola de administración y Taildrop para mandar archivos entre tus computadoras; mirá [redes](35-networking.md).
+Trae un [panel en la barra superior](09-the-top-bar.md#tailscale-and-dropbox), una web app para la consola de administración y Taildrop para mandar archivos entre tus computadoras. Mirá [redes](36-networking.md).
 
 ## ONCE
 
@@ -44,4 +44,4 @@ Trae un panel en la barra, una web app para la consola de administración y Tail
 
 ## NordVPN
 
-[NordVPN](https://nordvpn.com/) es un servicio de VPN clásico que te deja sacar tu tráfico por casi cualquier región del mundo. Para configurarlo, elegí _Instalar > Servicio > NordVPN_ desde el menú de Omarchy. Después del reinicio que te pide, ejecutá `nordvpn login` para iniciar sesión.
+[NordVPN](https://nordvpn.com/) es un servicio de VPN clásico que te deja sacar tu tráfico de internet por casi cualquier región del mundo. Para configurarlo, elegí _Instalar > Servicio > NordVPN_ desde el menú de Omarchy. Después del reinicio que te pide, ejecutá `nordvpn login` para iniciar sesión.

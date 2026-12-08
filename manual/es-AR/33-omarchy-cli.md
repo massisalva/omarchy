@@ -1,8 +1,8 @@
-# CLI de Omarchy
+# El comando omarchy
 
-Omarchy normalmente se maneja con los atajos de teclado y el menú de Omarchy (`Super + Space`). Pero también lo podés controlar con la CLI `omarchy`. Viene especialmente bien cuando tenés un agente de IA ayudándote a personalizar o configurar.
+Omarchy normalmente se maneja con los atajos de teclado y el menú de Omarchy (`Super + Space`). Pero todo lo que hacen es también un comando que podés escribir en la terminal: `omarchy`, la CLI (interfaz de línea de comandos) de Omarchy. Viene especialmente bien para scripts, para tus propios atajos y cuando tenés un agente de IA ayudándote a personalizar o configurar.
 
-La CLI tiene acceso a todas las herramientas internas que usa el menú y el resto del sistema. Para ver todo lo que hay, ejecutá `omarchy` en la terminal.
+Para ver todo lo que hay, ejecutá `omarchy` en la terminal.
 
 Se ve más o menos así:
 
@@ -42,24 +42,28 @@ Groups:
   ...
 ```
 
-Para diagnósticos, ejecutá `omarchy-debug --no-sudo --print` directamente. Muestra los diagnósticos y escribe `/tmp/omarchy-debug.log` sin pedir sudo, también en instalaciones por paquete, donde `omarchy debug` puede fallar con "Unknown Omarchy command".
-
 Y podés meterte en cada grupo:
 
 ```
 ~ ❯ omarchy capture
 Capture commands — Screenshots and screen recording:
-  omarchy capture color                                                                                                                                                                                                    Pick a color from the screen and copy it to the clipboard
-  omarchy capture qr                                                                                                                                                                                                       Decode a QR code from a screenshot region
-  omarchy capture screenrecording [--fullscreen] [--with-desktop-audio] [--with-microphone-audio] [--with-webcam] [--webcam-device=<device>] [--webcam-size=<small|medium|large>] [--resolution=<size>] [--stop-recording] [--status]  Start or stop screen recording
-  omarchy capture screenrecording with webcam                                                                                                                                                                              Pick a webcam and start a screen recording with it
-  omarchy capture screenshot [smart|region|windows|fullscreen|scroll] [copy|save]                                                                                                                                          Take a screenshot
-  omarchy capture text                                                                                                                                                                                                     Extract text from a screenshot region with OCR
-  omarchy capture webcam resize <smaller|larger|reset|small|medium|large>                                                                                                                                                  Resize the active webcam recording overlay
+  omarchy capture color              Pick a color from the screen and copy it to the clipboard
+  omarchy capture qr                 Decode a QR code from a screenshot region
+  omarchy capture screenrecording    Start or stop screen recording
+  omarchy capture screenshot         Take a screenshot
+  omarchy capture text               Extract text from a screenshot region with OCR
+  omarchy capture webcam resize      Resize the active webcam recording overlay
+  ...
 ```
+
+La salida real también lista las opciones que acepta cada comando.
 
 Todos los comandos aceptan además `--help`, ya sea que se lo pidas a un grupo entero (`omarchy capture --help`) o a un solo comando (`omarchy capture screenshot --help`).
 
 ### Abrir el menú desde la terminal
 
 El menú de Omarchy también se puede manejar desde scripts, algo práctico para tus propios atajos. `omarchy menu` lo abre en la raíz, y podés saltar directo a cualquier punto del árbol nombrándolo: `omarchy menu summon appearance.theme` va directo al selector de temas, `omarchy menu toggle system` abre el menú del sistema y lo cierra si ya estaba abierto, y `omarchy menu close` lo oculta.
+
+### Diagnósticos
+
+Ejecutá `omarchy debug --no-sudo --print` para mostrar los diagnósticos y escribir `/tmp/omarchy-debug.log` sin que te pida sudo. Mirá [solución de problemas](50-troubleshooting.md) para más.

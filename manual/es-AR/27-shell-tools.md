@@ -1,6 +1,18 @@
 # Herramientas de shell
 
-Además de las herramientas estándar de Linux, Omarchy trae un montón de herramientas de shell mejoradas. Estas son las principales.
+Además de las herramientas estándar de Linux, Omarchy trae un montón de herramientas mejoradas para la shell, la línea de comandos donde escribís en la terminal. Estas son las principales.
+
+| Herramienta | Qué hace |
+| --- | --- |
+| `ff` (fzf) | Buscar archivos con búsqueda difusa |
+| `cd` (Zoxide) | Saltar a carpetas en las que ya estuviste |
+| `rg` (ripgrep) | Buscar dentro del contenido de los archivos |
+| `ls` (eza) | Listar carpetas |
+| `fd` | Buscar archivos por nombre |
+| `bat` | Mostrar un archivo con resaltado de sintaxis |
+| `tldr` | Ejemplos cortos para cualquier comando |
+| `yt-dlp` | Bajar videos |
+| `try` | Tener ordenados los experimentos de programación |
 
 ## fzf
 
@@ -40,7 +52,7 @@ El manual completo está en `man fd`.
 
 ## bat
 
-[bat](https://github.com/sharkdp/bat) es `cat` con resaltado de sintaxis, números de línea y paginación. Ejecutá `bat somefile.rb` y vas a entender por qué cuesta volver atrás. También trabaja calladito para vos en otros lados: es lo que colorea tus páginas de manual y lo que dibuja las vistas previas en `ff`.
+[bat](https://github.com/sharkdp/bat) es `cat` con resaltado de sintaxis, números de línea y paginación. Ejecutá `bat somefile.rb` y vas a entender por qué cuesta volver atrás. También trabaja calladito para vos en otros lados: es lo que colorea tus páginas de manual (los manuales que abrís con `man`) y lo que dibuja las vistas previas en `ff`.
 
 El manual completo está en `man bat`.
 
@@ -57,5 +69,7 @@ El manual completo está en `man yt-dlp`.
 ## try
 
 [try](https://github.com/tobi/try) te facilita organizar experimentos de programación en carpetas con fecha. Todos los experimentos viven en `~/Work/tries` y llegás a ellos con `try`.
+
+## Carpetas bin de los proyectos
 
 Omarchy no agrega automáticamente la carpeta `bin/` de un proyecto al `PATH`. Ejecutá las herramientas locales de un proyecto en el que confiás con una ruta relativa explícita, como `bin/rails` o `./bin/dev`.
