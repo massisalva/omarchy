@@ -1,12 +1,12 @@
 # Marca personal
 
-Omarchy te deja poner el logo de tu empresa o tu marca personal en el salvapantallas y en la pantalla Acerca de.
+El salvapantallas y la pantalla Acerca de muestran el logo de Omarchy, dibujado con caracteres de texto. Lo podés reemplazar por el logo de tu empresa, tu propio arte o unas pocas palabras. Los dos se cambian en _Apariencia > Marca_ en el menú de Omarchy (`Super + Space`).
 
 ### Salvapantallas
 
-Podés cambiar el logo del salvapantallas en _Apariencia > Marca > Salvapantallas_. Es un logo en ASCII, así que podés editar el texto directamente, pero también le podés dar una imagen png o svg y la convertimos a ASCII. Queda bastante bien.
+Cambiá el logo del salvapantallas en _Apariencia > Marca > Salvapantallas_. Es un logo en ASCII, así que podés editar el texto directamente, pero también le podés dar una imagen png o svg, y Omarchy la convierte a ASCII. Queda bastante bien.
 
- ![branding-screensaver](images/branding-screensaver.webp)
+![El salvapantallas animando el logo de Omarchy en caracteres de texto](images/branding-screensaver.webp)
 
 Ese menú tiene tres opciones:
 
@@ -16,11 +16,11 @@ Ese menú tiene tres opciones:
 
 ### Pantalla Acerca de
 
-Las mismas tres opciones están en _Apariencia > Marca > Acerca de_ para la pantalla _Acerca de_ que abrís desde el menú de Omarchy, y funcionan igual: el archivo es `~/.config/omarchy/branding/about.txt`, y la ventana Acerca de aparece después de cada cambio. El arte de Acerca de se convierte a un tamaño más chico que el del salvapantallas, porque tiene que entrar en una ventana en vez de llenar toda la pantalla.
+Las mismas tres opciones están en _Apariencia > Marca > Acerca de_ para la pantalla _Acerca de_ que abrís desde el menú de Omarchy, y funcionan igual. El archivo es `~/.config/omarchy/branding/about.txt`, y la ventana Acerca de aparece después de cada cambio. El arte de Acerca de se convierte a un tamaño más chico que el del salvapantallas, porque tiene que entrar en una ventana en vez de llenar toda la pantalla.
 
-Mientras la ventana está abierta, una franja de luz blanca brillante le pasa en diagonal por encima al arte cada pocos segundos y después lo deja quieto otra vez. Tu propio arte también la tiene, siempre que cada carácter ocupe una columna de ancho — todo lo que genera _Desde una imagen_ cumple con eso. El arte hecho con emojis o caracteres de doble ancho queda quieto, y lo mismo pasa con la pantalla si usás tu propia configuración de fastfetch: en esos casos, un logo quieto es la animación haciéndose a un lado en vez de romperse, porque pasarles un destello por encima dejaría el resto de la línea fuera de lugar.
+Mientras la ventana está abierta, una franja de luz blanca brillante le pasa por encima al arte cada pocos segundos. Tu propio arte también la tiene, siempre que cada carácter ocupe una columna de ancho, y todo lo que genera _Desde una imagen_ cumple con eso. El arte hecho con emojis o caracteres de doble ancho queda quieto, y lo mismo pasa con la pantalla si usás tu propia configuración de fastfetch. Es a propósito, no un error.
 
- ![branding-about](images/branding-about.webp)
+![La pantalla Acerca de con el logo de Omarchy al lado de los datos de hardware y software](images/branding-about.webp)
 
 ### Convertir imágenes vos mismo
 
@@ -40,4 +40,4 @@ Acepta `--width` y `--height` en columnas y filas de la terminal, un `--mode` qu
 omarchy ascii "Back in five" > ~/.config/omarchy/branding/screensaver.txt
 ```
 
-Recibe el texto como argumentos, o lo lee de una tubería si no le pasás ninguno. La fuente tiene solo letras y espacios — se dibujó sin dígitos ni signos de puntuación — así que cualquier otra cosa se descarta y se nombra en stderr en vez de desaparecer en silencio.
+Recibe el texto como argumentos, o lo lee de una tubería si no le pasás ninguno. La fuente tiene solo letras y espacios, sin dígitos ni signos de puntuación, así que cualquier otra cosa se deja afuera, y el comando te dice qué caracteres descartó.
