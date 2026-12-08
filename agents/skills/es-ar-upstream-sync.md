@@ -121,7 +121,7 @@ Atajos para traducir a mano:
   python3 scripts/es-ar-manual-hunks.py apply --base "$BASE" 17-ai.md /tmp/17-ai.json
   ```
 
-  Si ya hiciste commits de traducción encima del merge, usá el hash del merge en lugar de `HEAD` (`git merge-base <merge>^1 <merge>^2`). Un capítulo nuevo, o uno que perdió la correspondencia de líneas, se traduce entero a mano; el script lo avisa.
+  Si ya hiciste commits de traducción encima del merge, usá el hash del merge en lugar de `HEAD` (`git merge-base <merge>^1 <merge>^2`). Si upstream renumeró capítulos (pasó el 2026-12-08: casi todo `pending` y `prune` eran capítulos del manual), primero renombrá los de es-AR al número nuevo con `git mv` y después pasale al script el nombre viejo con `--from` (por ejemplo `--from 17-ai.md 32-ai.md`). Un capítulo nuevo, o uno que perdió la correspondencia de líneas, se traduce entero a mano; el script lo avisa.
 
 Al traducir, respetá las convenciones de es-AR:
 
