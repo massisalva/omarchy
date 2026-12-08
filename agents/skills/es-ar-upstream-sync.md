@@ -157,18 +157,25 @@ Si hubo textos nuevos en la interfaz, revisalos en pantalla como pide [visual-ve
 
 ## 8. Publicar
 
+El sync puede llevar más de un día: el nombre de la rama sale del worktree, no de la fecha de hoy.
+
 ```bash
-git push -u origin sync/upstream-$(date +%F)
+rama=$(git branch --show-current)   # sync/upstream-<fecha del paso 2>
+git push -u origin "$rama"
 gh pr create --repo massisalva/omarchy --base quattro --title "Sync with upstream $(date +%F)"
 ```
 
-Cuando pase "Check translation structure", mergeá el PR con merge commit (`gh pr merge --merge`) y borrá el worktree:
+Cuando pase "Check translation structure", mergeá el PR con merge commit (`gh pr merge --merge`) y limpiá. No te lo saltees: si no, quedan el worktree (unos 70 MB) y la rama, acá y en GitHub.
 
 ```bash
+rama=$(git -C ~/Proyectos/omarchy-sync branch --show-current)
 cd ~/Proyectos/omarchy
 git worktree remove ~/Proyectos/omarchy-sync
-git branch -d sync/upstream-$(date +%F)
+git branch -d "$rama"
+git push origin --delete "$rama"
 ```
+
+Si `git worktree remove` se niega, es porque quedaron cambios o archivos nuevos: revisalos con `git -C ~/Proyectos/omarchy-sync status` antes de pensar en `--force`. `git branch -d` solo borra una rama ya mergeada; si se niega, el merge no se hizo.
 
 ## 9. Aplicar en el escritorio
 
