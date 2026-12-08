@@ -16,6 +16,11 @@ Uso, desde la raíz del repo:
     python3 scripts/es-ar-manual-hunks.py show  --base "$BASE" 17-ai.md
     python3 scripts/es-ar-manual-hunks.py apply --base "$BASE" 17-ai.md 17-ai.json
 
+Si upstream renumeró el capítulo, primero se renombra el de es-AR al nombre
+nuevo (git mv) y se indica el nombre viejo con --from:
+
+    python3 scripts/es-ar-manual-hunks.py show --base "$BASE" --from 17-ai.md 32-ai.md
+
 `show` lista cada hunk numerado: las líneas de es-AR que reemplaza (ES-) y el
 inglés nuevo (EN+). `apply` toma un JSON {"<n>": ["línea", ...]} con la
 traducción de cada hunk; cada lista tiene que tener tantas líneas como el EN+
@@ -30,6 +35,7 @@ import json
 import re
 import subprocess
 import sys
+import tempfile
 from pathlib import Path
 
 
@@ -37,9 +43,20 @@ def git(*args):
     return subprocess.check_output(["git", *args], text=True)
 
 
-def hunks(base, chapter):
-    """Hunks de manual/<chapter> entre BASE y el working tree, sin contexto."""
-    diff = git("diff", "-U0", base, "--", f"manual/{chapter}")
+def hunks(base, chapter, old_chapter):
+    """Hunks entre manual/<old_chapter> en BASE y manual/<chapter> del working tree, sin contexto."""
+    if old_chapter == chapter:
+        diff = git("diff", "-U0", base, "--", f"manual/{chapter}")
+    else:
+        # El capítulo cambió de número: se compara el texto viejo, guardado aparte, con el nuevo.
+        with tempfile.NamedTemporaryFile("w", suffix=".md") as old:
+            old.write(git("show", f"{base}:manual/{old_chapter}"))
+            old.flush()
+            # --no-index sale con 1 cuando hay diferencias.
+            run = subprocess.run(["git", "diff", "--no-index", "-U0", old.name, f"manual/{chapter}"], capture_output=True, text=True)
+            if run.returncode not in (0, 1):
+                sys.exit(run.stderr)
+            diff = run.stdout
     out = []
     for line in diff.splitlines():
         m = re.match(r"^@@ -(\d+)(?:,(\d+))? \+(\d+)(?:,(\d+))? @@", line)
@@ -61,6 +78,7 @@ def main():
     parser.add_argument("command", choices=["show", "apply"])
     parser.add_argument("--base", required=True, help="commit con el inglés que ya estaba traducido")
     parser.add_argument("chapter", help="nombre del capítulo, por ejemplo 17-ai.md")
+    parser.add_argument("--from", dest="old_chapter", help="nombre que tenía el capítulo en BASE, si upstream lo renumeró (por ejemplo 17-ai.md para el 32-ai.md de hoy)")
     parser.add_argument("translations", nargs="?", help="JSON con la traducción de cada hunk (para apply)")
     args = parser.parse_args()
 
@@ -69,13 +87,14 @@ def main():
     if not path.exists():
         sys.exit(f"{chapter}: no existe en es-AR. Es un capítulo nuevo: traducilo entero a partir de manual/{chapter}.")
     es = lines(path.read_text())
-    old_en = lines(git("show", f"{args.base}:manual/{chapter}"))
+    old_chapter = args.old_chapter or chapter
+    old_en = lines(git("show", f"{args.base}:manual/{old_chapter}"))
     if len(es) != len(old_en):
         sys.exit(
             f"{chapter}: es-AR tiene {len(es)} líneas y el inglés de BASE {len(old_en)}. "
             "Sin la misma estructura no se puede aplicar por líneas: traducí este capítulo a mano."
         )
-    hs = hunks(args.base, chapter)
+    hs = hunks(args.base, chapter, old_chapter)
 
     if args.command == "show":
         for i, h in enumerate(hs):
