@@ -292,13 +292,8 @@
     "label": "Huella digital"
   },
   "setup.security.fido2": {
-    "label": "FIDO2"
-  },
-  "setup.security.sshd": {
-    "label": "SSHD"
-  },
-  "setup.security.ssh-agent": {
-    "label": "Agente SSH"
+    "label": "Llave FIDO2",
+    "description": "Usá una YubiKey u otra llave FIDO2 para sudo y los pedidos de administrador"
   },
   "setup.security.sudoless-docker": {
     "label": "Docker sin sudo"
@@ -607,10 +602,7 @@
     "label": "Huella digital"
   },
   "remove.security.fido2": {
-    "label": "FIDO2"
-  },
-  "remove.security.sshd": {
-    "label": "SSHD"
+    "label": "Llave FIDO2"
   },
   "remove.security.sudoless-docker": {
     "label": "Docker sin sudo"
@@ -641,9 +633,6 @@
   },
   "remove.service.microsoft": {
     "label": "Microsoft"
-  },
-  "remove.service.ssh-agent": {
-    "label": "Agente SSH"
   },
   "remove.dictation.superwhisper": {
     "label": "Superwhisper"
@@ -1508,5 +1497,36 @@
   "system.tiny": {
     "label": "Reiniciar en Tiny",
     "description": "Solo Hyprland, para poca memoria o para volver a entrar. Nada se bloquea al suspender. Hasta ejecutar omarchy system tiny off"
+  },
+  "setup.security.ssh.gcr-off": {
+    "label": "Apagar agente gcr",
+    "description": "Apaga el agente SSH de gcr, para que SSH use uno que configures vos"
+  },
+  "setup.security.ssh": {
+    "label": "SSH"
+  },
+  "setup.security.ssh.publish": {
+    "label": "Subir a GitHub",
+    "description": "Crea la clave SSH de este equipo y la agrega a GitHub"
+  },
+  "setup.security.ssh.revoke": {
+    "label": "Quitar de GitHub",
+    "description": "Borra de GitHub la clave SSH de este equipo o de uno perdido"
+  },
+  "setup.security.ssh.sshd": {
+    "label": "Permitir accesos",
+    "description": "Deja que otros equipos entren a este por SSH con una clave autorizada"
+  },
+  "setup.security.ssh.stop-logins": {
+    "label": "Cortar accesos",
+    "description": "Apaga el servidor SSH y cierra su puerto"
+  },
+  "setup.security.ssh.switch": {
+    "label": "Pasar SSH al TPM",
+    "description": "Reemplaza el agente SSH de gcr por el del TPM, que guarda la clave de este equipo"
+  },
+  "setup.security.ssh.sync": {
+    "label": "Traer de GitHub",
+    "description": "Deja entrar acá a las claves SSH que están en GitHub y saca las que se borraron allá"
   }
 }
